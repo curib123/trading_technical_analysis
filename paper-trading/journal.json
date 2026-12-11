@@ -681,6 +681,93 @@
         "Higher-timeframe structure, confirmed signal, full news gate and order feasibility not established"
       ],
       "lesson": "First partial market-data recovery: lowercase productType=usdt-futures with granularity=5m and limit=100 returned timestamped candles. Recent 21 closed candles passed continuity and OHLC checks; exclude still-open candle. This is a retrieval improvement, not a change of trading rules. Use the working URL in subsequent evaluations, but do not infer higher-timeframe confirmation or backfill trades. Volume expansion on a declining candle alone does not establish a short."
+    },
+    {
+      "id": "scheduled-20261211T175226Z",
+      "evaluated_at": "2026-12-11T17:52:26Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46915.5,
+        "change_24h": -0.01258,
+        "exchange_timestamp_ms": 1797011391227,
+        "exchange_timestamp": "2026-12-11T17:49:51.227Z",
+        "age_seconds": 154.773,
+        "age_reference": "evaluation start",
+        "fresh": false,
+        "bid": 46915.5,
+        "ask": 46915.6,
+        "funding_rate": 0.000002,
+        "high_24h": 47710.1,
+        "low_24h": 45625,
+        "holding_amount": 37090.802500000565
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "stale repeated response, no newly verified closed candles",
+        "request_time": "2026-12-11T16:53:01.045Z",
+        "response_age_seconds": 3564.955,
+        "returned_rows": 100,
+        "last_closed_candle_end_at_response_time": "2026-12-11T16:50:00Z",
+        "last_closed_candle_close": 46485.1,
+        "last_closed_candle_age_seconds": 3746,
+        "excluded_open_candle_start": "2026-12-11T16:50:00Z",
+        "missing_current_closed_5m_intervals": 12,
+        "notes": "Same requestTime and last candle as previous evaluation. The candle open at response time cannot now be treated as finalized. No new candles processed."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=101",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100&endTime=1797011400000",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&limit=100",
+        "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+      ],
+      "news_context": {
+        "context": "December 11 reporting described ongoing Fed and inflation-related risk-off pressure; December 10 BTC ETF net outflow approximately $41M. Complete news-entry gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m response repeats the preceding evaluation's requestTime and data; last fully closed candle ends 16:50 UTC, with twelve subsequent closed 5m intervals unverified at evaluation start",
+        "1D, 4H, 1H, 15m and alternative candle endpoints inaccessible",
+        "Direct HTTPS request failed DNS resolution",
+        "Ticker 154.773 seconds old at evaluation start; no confirmed signal or subsequent executable quote",
+        "Full news gate and position-size/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "An HTTP success response is not proof of live data. The only accessible candle URL returned the identical exchange requestTime as the previous evaluation, about 59 minutes old; require fresh closed-candle coverage and never promote a previously open snapshot to a final candle. A newer ticker alone does not resolve the gap. No strategy-rule change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

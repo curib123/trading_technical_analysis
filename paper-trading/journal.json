@@ -1151,6 +1151,95 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261211T215226Z",
+      "evaluated_at": "2026-12-11T21:52:26.000Z",
+      "timestamp_note": "Evaluation start/as-of clock; source ages measured at that time, not commit time.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46654.6,
+        "change_24h": -0.01235,
+        "exchange_timestamp_ms": 1797024377636,
+        "exchange_timestamp": "2026-12-11T21:26:17.636Z",
+        "age_seconds": 1568.364,
+        "fresh": false,
+        "bid": 46654.5,
+        "ask": 46654.6,
+        "funding_rate": 0.000026,
+        "high_24h": 47530,
+        "low_24h": 45625,
+        "holding_amount": 36775.685700000584,
+        "freshness_note": "26 minutes stale at evaluation start; not executable."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Stale response identical in request timestamp and last closed candle to previous journal evaluation; no newly validated intervals.",
+        "request_time": "2026-12-11T19:52:40.168Z",
+        "response_age_seconds": 7185.832,
+        "returned_rows": 100,
+        "last_closed_candle_end_at_response_time": "2026-12-11T19:50:00.000Z",
+        "last_closed_candle_close": 46692.8,
+        "last_closed_candle_age_seconds": 7346,
+        "excluded_open_candle_start": "2026-12-11T19:50:00.000Z",
+        "missing_current_closed_5m_intervals": 24,
+        "newly_verified_historical_intervals": 0,
+        "notes": "The last returned row was open at its exchange response timestamp; exclude despite elapsed wall-clock time. Prior journal already validated closed tail. No fresh timeframe; full response not revalidated."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100&endTime=1797025800000",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=usdt-futures",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://defillama.com/etfs"
+      ],
+      "news_context": {
+        "context": "Dec 11 WSJ reporting attributes risk-off to quarter-point Fed hike; DefiLlama reports Dec 10 BTC spot ETF net outflow $40.8M. Full primary-source calendar and entry gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m stale; 24 latest closed intervals missing",
+        "1D, 4H, 1H, 15m inaccessible including alternate limit/UTC requests",
+        "Ticker 26 minutes stale",
+        "Direct HTTPS DNS resolution failed",
+        "Full news gate and position sizing/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Successful HTTP/API response may be cached for hours. Compare exchange request time and last closed interval with evaluation time; do not promote formerly open candle or infer missing outcomes. No intervening evaluation is present in journal since 19:52 UTC; do not manufacture a record for the gap. No strategy change or performance inference.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

@@ -422,6 +422,265 @@
         "No closed candle structure, confirmed trigger, sizing or margin verification; no existing position to manage"
       ],
       "lesson": "The price rebounded from the preceding sampled ticker while the rolling low declined; neither proves a retest or entry. Repeated data-access failures are operational observations, not strategy losses. Do not relax entry gates or backfill hypothetical trades."
+    },
+    {
+      "id": "scheduled-20261211T165229Z",
+      "evaluated_at": "2026-12-11T16:53:14Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46482,
+        "change_24h": -0.02401,
+        "exchange_timestamp_ms": 1797007740890,
+        "exchange_timestamp": "2026-12-11T16:49:00.890Z",
+        "age_seconds": 253.11,
+        "fresh": false,
+        "bid": 46481.9,
+        "ask": 46482,
+        "funding_rate": -0.000014,
+        "high_24h": 47728.1,
+        "low_24h": 45625,
+        "holding_amount": 37324.15270000056
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "request_time": "2026-12-11T16:53:01.045Z",
+        "returned_rows": 100,
+        "closed_rows_available": 99,
+        "programmatically_validated_recent_closed_rows": 21,
+        "remaining_closed_rows": "not programmatically validated",
+        "excluded_open_candle_start": "2026-12-11T16:50:00.000Z",
+        "last_closed_candle": {
+          "start": "2026-12-11T16:45:00.000Z",
+          "end": "2026-12-11T16:50:00.000Z",
+          "open": 46585.8,
+          "high": 46600,
+          "low": 46401,
+          "close": 46485.1,
+          "base_volume": 633.9454,
+          "relative_volume_20": 1.4760882160679127
+        },
+        "recent_closed_window_high": 46990,
+        "recent_closed_window_low": 45625,
+        "recent_ohlcv": [
+          [
+            1797001500000,
+            45800.1,
+            45949.8,
+            45625,
+            45910,
+            395.1642
+          ],
+          [
+            1797001800000,
+            45910,
+            46020,
+            45858.7,
+            45863.9,
+            356.8791
+          ],
+          [
+            1797002100000,
+            45863.9,
+            45996.8,
+            45782.7,
+            45918,
+            284.7078
+          ],
+          [
+            1797002400000,
+            45918,
+            46361.8,
+            45889.3,
+            46208,
+            975.9307
+          ],
+          [
+            1797002700000,
+            46208,
+            46317,
+            46105.1,
+            46180.9,
+            557.8127
+          ],
+          [
+            1797003000000,
+            46180.9,
+            46416.4,
+            46163,
+            46399.7,
+            333.0448
+          ],
+          [
+            1797003300000,
+            46399.7,
+            46493.4,
+            46322.6,
+            46370.7,
+            758.825
+          ],
+          [
+            1797003600000,
+            46370.7,
+            46573.2,
+            46317.6,
+            46317.6,
+            489.4052
+          ],
+          [
+            1797003900000,
+            46317.6,
+            46520.7,
+            46317.6,
+            46421.6,
+            216.421
+          ],
+          [
+            1797004200000,
+            46421.6,
+            46990,
+            46388.2,
+            46840.8,
+            1411.5189
+          ],
+          [
+            1797004500000,
+            46840.8,
+            46940,
+            46664.5,
+            46687,
+            540.5464
+          ],
+          [
+            1797004800000,
+            46687,
+            46753.1,
+            46591.7,
+            46608.2,
+            277.07
+          ],
+          [
+            1797005100000,
+            46608.2,
+            46776.9,
+            46557.5,
+            46706.5,
+            209.3739
+          ],
+          [
+            1797005400000,
+            46706.5,
+            46727.8,
+            46536.5,
+            46558.9,
+            356.7329
+          ],
+          [
+            1797005700000,
+            46558.9,
+            46816.6,
+            46556.7,
+            46717.7,
+            395.7486
+          ],
+          [
+            1797006000000,
+            46717.7,
+            46938,
+            46692.7,
+            46818.3,
+            356.2028
+          ],
+          [
+            1797006300000,
+            46818.3,
+            46818.3,
+            46655,
+            46666.7,
+            208.5256
+          ],
+          [
+            1797006600000,
+            46666.7,
+            46766,
+            46629.6,
+            46656.1,
+            182.3032
+          ],
+          [
+            1797006900000,
+            46656.1,
+            46687.5,
+            46577,
+            46665.5,
+            224.3193
+          ],
+          [
+            1797007200000,
+            46665.5,
+            46672.7,
+            46567.7,
+            46585.8,
+            59.0006
+          ],
+          [
+            1797007500000,
+            46585.8,
+            46600,
+            46401,
+            46485.1,
+            633.9454
+          ]
+        ],
+        "columns": [
+          "start_ms",
+          "open",
+          "high",
+          "low",
+          "close",
+          "base_volume"
+        ]
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1h&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=20",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&type=market&limit=20",
+        "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9"
+      ],
+      "news_context": {
+        "context": "December 11 reporting attributes risk-off pressure to Fed rate increase and inflation; complete news-entry gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "1D, 4H, 1H and 15m requests remain inaccessible despite lowercase productType and alternate limits",
+        "Ticker precedes latest closed 5m candle and is not a verified subsequent executable quote",
+        "Higher-timeframe structure, confirmed signal, full news gate and order feasibility not established"
+      ],
+      "lesson": "First partial market-data recovery: lowercase productType=usdt-futures with granularity=5m and limit=100 returned timestamped candles. Recent 21 closed candles passed continuity and OHLC checks; exclude still-open candle. This is a retrieval improvement, not a change of trading rules. Use the working URL in subsequent evaluations, but do not infer higher-timeframe confirmation or backfill trades. Volume expansion on a declining candle alone does not establish a short."
     }
   ],
   "metrics": {

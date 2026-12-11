@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "initial_virtual_equity_usdt": 15,
+  "risk_fraction": 0.01,
+  "minimum_net_rr": 3,
+  "venue": "Bitget",
+  "instrument": "BTCUSDT USDT perpetual",
+  "positions": [],
+  "closed_trades": [],
+  "evaluations": [],
+  "metrics": {
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "net_pnl_usdt": 0,
+    "win_rate": null,
+    "max_drawdown": 0
+  },
+  "last_processed_candle": null
+}

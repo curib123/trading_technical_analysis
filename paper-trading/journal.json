@@ -376,6 +376,52 @@
         "No verified structure, executable quote, or order sizing/margin verification; no open position to manage"
       ],
       "lesson": "The latest sampled price fell below the previous sampled 24h low, but the samples do not establish a closed-candle breakout or retest. Do not fabricate a short or label missed price movement a loss. Eight data-blocked evaluations yield zero closed-trade evidence."
+    },
+    {
+      "id": "scheduled-20261211T155226Z",
+      "evaluated_at": "2026-12-11T15:52:26Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46359.9,
+        "change_24h": -0.0253,
+        "exchange_timestamp_ms": 1797003963878,
+        "exchange_timestamp": "2026-12-11T15:46:03.878Z",
+        "age_seconds": 382.122,
+        "fresh": false,
+        "bid": 46359.9,
+        "ask": 46360,
+        "funding_rate": -0.000001,
+        "high_24h": 47728.1,
+        "low_24h": 45625,
+        "holding_amount": 37084.32360000056
+      },
+      "validated_timeframes": [],
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=20",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&type=market&limit=20",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+      ],
+      "news_context": {
+        "context": "December 11 reports describe rate hike and inflation-related pressure; no full news gate established.",
+        "gate": "Partial; no entry after market-data gates failed"
+      },
+      "blockers": [
+        "Ticker stale relative to evaluation",
+        "All five V2 candle requests, historical and reduced-limit V2 and V3 fallback inaccessible via web",
+        "Direct HTTP curl could not resolve api.bitget.com",
+        "No closed candle structure, confirmed trigger, sizing or margin verification; no existing position to manage"
+      ],
+      "lesson": "The price rebounded from the preceding sampled ticker while the rolling low declined; neither proves a retest or entry. Repeated data-access failures are operational observations, not strategy losses. Do not relax entry gates or backfill hypothetical trades."
     }
   ],
   "metrics": {

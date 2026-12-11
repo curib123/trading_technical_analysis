@@ -188,6 +188,56 @@
         "No verified entry, executable quote, order-size or margin assessment; no open positions requiring exit processing"
       ],
       "lesson": "The v3 endpoint fallback also failed. Four consecutive skips establish a persistent access problem, not trading performance; a reliable network-enabled Bitget OHLCV source must be validated before any simulated entry."
+    },
+    {
+      "id": "scheduled-20261211T115233Z",
+      "evaluated_at": "2026-12-11T11:52:33Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46908.9,
+        "change_24h": -0.02565,
+        "exchange_timestamp_ms": 1796989155444,
+        "exchange_timestamp": "2026-12-11T11:39:15.444Z",
+        "age_seconds": 797.556,
+        "fresh": false,
+        "bid": 46908.9,
+        "ask": 46909,
+        "funding_rate": -0.000013,
+        "high_24h": 48820,
+        "low_24h": 46179.2,
+        "holding_amount": 37418.8682
+      },
+      "validated_timeframes": [],
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&type=market&limit=10",
+        "https://api.bitget.com/api/v3/market/history-candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&limit=100",
+        "https://www.bitget.com/docs/catalog/market/market-data",
+        "https://www.f1ow.com/etf-flows/btc",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      ],
+      "news_context": {
+        "dec10_etf_net_flow_usd_m": -40.8,
+        "dec11_reporting": "Risk-off context following Fed quarter-point increase; not a signal",
+        "gate": "partial context only; no full entry gate assessment due to market data failure"
+      },
+      "blockers": [
+        "Exchange ticker stale at evaluation",
+        "All five V2 market candle endpoints inaccessible; V2 historical, V3 recent including explicit market type and small limit, and V3 historical requests also inaccessible",
+        "Direct HTTP attempt failed DNS resolution",
+        "No validated structure or executable quote; no entry or sizing assessment; no open positions to manage"
+      ],
+      "lesson": "Five consecutive WAIT decisions caused by missing data. Even a new snapshot and smaller V3 market request do not resolve continuity or freshness. Verify a reliable network-enabled market data source before evaluating strategy profitability; no strategy rule changes."
     }
   ],
   "metrics": {

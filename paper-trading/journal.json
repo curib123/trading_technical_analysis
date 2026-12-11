@@ -768,6 +768,95 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261211T185227Z",
+      "evaluated_at": "2026-12-11T18:52:27.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46781.6,
+        "change_24h": -0.01363,
+        "exchange_timestamp_ms": 1797015079010,
+        "exchange_timestamp": "2026-12-11T18:51:19.010Z",
+        "age_seconds": 67.99,
+        "age_reference": "evaluation start",
+        "fresh": false,
+        "freshness_note": "Delayed snapshot, not a subsequent executable quote for a confirmed signal; no numeric cutoff defined in protocol.",
+        "bid": 46782.4,
+        "ask": 46782.5,
+        "funding_rate": 0.000011,
+        "high_24h": 47646.1,
+        "low_24h": 45625,
+        "holding_amount": 37048.289900000564
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical gap partially recovered; current candles stale",
+        "request_time": "2026-12-11T17:52:42.687Z",
+        "response_age_seconds": 3584.313,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 13,
+        "tail_ohlc_continuity_valid": true,
+        "newly_verified_historical_intervals": 12,
+        "verified_new_interval_start": "2026-12-11T16:50:00.000Z",
+        "last_closed_candle_end_at_response_time": "2026-12-11T17:50:00.000Z",
+        "last_closed_candle_close": 46920.7,
+        "last_closed_candle_age_seconds": 3747,
+        "excluded_open_candle_start": "2026-12-11T17:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "notes": "Validated only 13 closed tail rows including one overlap with evaluation #010. Twelve historical intervals from 16:50 to 17:50 UTC now verified; twelve newer closed intervals from 17:50 to 18:50 UTC missing. No open positions to process; last_processed_candle unchanged."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+        "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+      ],
+      "news_context": {
+        "context": "December 11 reporting describes risk-off pressure following Fed rate hike and CPI; TFTC reports December 10 ETF net outflow $41.1M. Full entry news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m response requestTime is about 60 minutes old; 12 currently closed intervals remain missing",
+        "1D, 4H, 1H, 15m and alternative candle requests inaccessible",
+        "Direct HTTPS DNS failure",
+        "Ticker delayed and no confirmed signal or subsequent executable quote",
+        "Full news gate and position sizing/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "A newer candle response can recover an earlier gap while still missing the current interval. Verify candle closure against exchange response time, not later evaluation time; do not backdate entries after recovering historical data. No strategy-rule change; no trading performance inference.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

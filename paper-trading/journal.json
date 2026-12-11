@@ -86,6 +86,55 @@
         "No verified entry or executable quote; minimum order and margin feasibility not evaluated"
       ],
       "lesson": "Repeated data-access failure is an operational blocker, not evidence about strategy win rate. Do not count skipped evaluations as losses or open positions from stale prices."
+    },
+    {
+      "id": "scheduled-20261211T095226Z",
+      "evaluated_at": "2026-12-11T09:52:26Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46580.2,
+        "change_24h": -0.02201,
+        "exchange_timestamp_ms": 1796981780777,
+        "exchange_timestamp": "2026-12-11T09:36:20.777Z",
+        "age_seconds": 965.223,
+        "fresh": false,
+        "bid": 46578.2,
+        "ask": 46578.3,
+        "funding_rate": -0.000008,
+        "high_24h": 48820,
+        "low_24h": 46179.2,
+        "holding_amount": 37149.2283
+      },
+      "validated_timeframes": [],
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/tickers?productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES&timestamp=1796982746000",
+        "https://farside.co.uk/btc/",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      ],
+      "news_context": {
+        "dec10_etf_net_flow_usd_m": -40.8,
+        "prior_partial_flow_usd_m": -86.3,
+        "all_fund_columns_populated": true,
+        "gate": "not fully assessed; mandatory market data gates failed"
+      },
+      "blockers": [
+        "Bitget ticker returned a newer but stale exchange snapshot",
+        "All five requested OHLCV endpoints inaccessible; 5m history and reduced-limit alternatives also inaccessible",
+        "Direct curl attempt failed DNS resolution for api.bitget.com",
+        "No closed candle validation or executable quote; news gate, order-size and margin feasibility not completed"
+      ],
+      "lesson": "A changed ticker does not establish quote freshness or candle continuity. Keep all three skipped evaluations outside the win/loss denominator; do not substitute another venue's prices for Bitget fills."
     }
   ],
   "metrics": {

@@ -1,7 +1,7 @@
-# Live BTC Technical Analysis
+# Trading Technical Analysis Skill
 
-A read-only, paper-trading research dashboard for Bitget BTCUSDT USDT perpetual futures. No API keys, order execution, or guaranteed signals.
+A reusable instruction guide for ChatGPT, not an application. Read [SKILL.md](SKILL.md) before performing live BTC/USDT technical analysis.
 
-Run locally: `python -m http.server 8000`, then open http://localhost:8000. The browser requests public Bitget market data directly. If the exchange or browser blocks requests, the dashboard fails closed rather than fabricating data.
+Example request: Read the latest SKILL.md in curib123/trading_technical_analysis and analyze BTCUSDT now. Provide a conditional LONG, SHORT, or WAIT decision, verified entry levels, stop loss, take profit, and risk sizing.
 
-Strategy: daily trend → hourly structure → five-minute closed-candle breakout and retest. Default minimum reward/risk is 3:1. Signals are conditional research setups, not calibrated probabilities or investment advice. Backtest and paper trade before using real money.
+The repository does not automatically install a ChatGPT skill. Reference it in a conversation with repository access. No trading orders are executed. The methodology is experimental and has not been backtested.

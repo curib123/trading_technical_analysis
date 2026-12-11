@@ -7,7 +7,32 @@
   "instrument": "BTCUSDT USDT perpetual",
   "positions": [],
   "closed_trades": [],
-  "evaluations": [],
+  "evaluations": [
+    {
+      "id": "manual-20261211T084428Z",
+      "evaluated_at": "2026-12-11T08:44:28Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46739.3,
+        "change_24h": -0.0302,
+        "exchange_timestamp_ms": 1796978107459,
+        "exchange_timestamp": "2026-12-11T08:35:07.459Z",
+        "fresh": false
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200"
+      ],
+      "blockers": [
+        "Ticker timestamp not current at evaluation",
+        "1H and 5M candle endpoints inaccessible; remaining timeframe validation and news gate not completed after mandatory entry gates failed"
+      ],
+      "lesson": "Do not treat a cached ticker or unverified candle structure as an executable entry."
+    }
+  ],
   "metrics": {
     "wins": 0,
     "losses": 0,

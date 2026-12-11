@@ -31,6 +31,61 @@
         "1H and 5M candle endpoints inaccessible; remaining timeframe validation and news gate not completed after mandatory entry gates failed"
       ],
       "lesson": "Do not treat a cached ticker or unverified candle structure as an executable entry."
+    },
+    {
+      "id": "scheduled-20261211T085227Z",
+      "evaluated_at": "2026-12-11T08:52:27Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46739.3,
+        "change_24h": -0.0302,
+        "exchange_timestamp_ms": 1796978107459,
+        "exchange_timestamp": "2026-12-11T08:35:07.459Z",
+        "age_seconds": 1039.541,
+        "fresh": false,
+        "bid": 46739.3,
+        "ask": 46739.4,
+        "funding_rate": 0.000019,
+        "high_24h": 48820,
+        "low_24h": 46179.2
+      },
+      "validated_timeframes": [],
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES&timestamp=1796979147000",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://farside.co.uk/btc/",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      ],
+      "news_context": {
+        "fed_target_range_pct": [
+          4,
+          4.25
+        ],
+        "nov_cpi_yoy_pct": 3.7,
+        "nov_core_cpi_yoy_pct": 2.9,
+        "dec10_etf_net_flow_usd_m": -86.3,
+        "etf_preliminary": true,
+        "next_bls_ppi": "2026-12-15T13:30:00Z",
+        "gate": "not fully assessed; market data failure already prevents entry"
+      },
+      "blockers": [
+        "Same stale exchange ticker timestamp as previous evaluation; alternate ticker request inaccessible",
+        "All five OHLCV endpoints inaccessible, including smaller 5m request and historical fallback",
+        "Direct network attempt could not resolve api.bitget.com",
+        "No verified entry or executable quote; minimum order and margin feasibility not evaluated"
+      ],
+      "lesson": "Repeated data-access failure is an operational blocker, not evidence about strategy win rate. Do not count skipped evaluations as losses or open positions from stale prices."
     }
   ],
   "metrics": {
@@ -39,7 +94,11 @@
     "breakeven": 0,
     "net_pnl_usdt": 0,
     "win_rate": null,
-    "max_drawdown": 0
+    "max_drawdown": 0,
+    "realized_equity_usdt": 15,
+    "profit_factor": null,
+    "average_r": null,
+    "expectancy_usdt": null
   },
   "last_processed_candle": null
 }

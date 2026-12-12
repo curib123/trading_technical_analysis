@@ -1417,6 +1417,94 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T005227Z",
+      "evaluated_at": "2026-12-12T00:52:27.000Z",
+      "timestamp_note": "Evaluation start/as-of clock; source ages measured at that time, not commit time.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47252.8,
+        "change_24h": 0.00734,
+        "exchange_timestamp_ms": 1797035433764,
+        "exchange_timestamp": "2026-12-12T00:30:33.764Z",
+        "age_seconds": 1313.236,
+        "fresh": false,
+        "bid": 47252.7,
+        "ask": 47252.8,
+        "funding_rate": 0.000003,
+        "high_24h": 47445.8,
+        "low_24h": 45625,
+        "holding_amount": 36857.61210000058,
+        "freshness_note": "21m53s stale; not executable."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Prior gap recovered, latest gap remains.",
+        "request_time": "2026-12-11T23:52:39.810Z",
+        "response_age_seconds": 3587.19,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-11T23:50:00.000Z",
+        "last_closed_candle_close": 46916.9,
+        "last_closed_candle_age_seconds": 3747,
+        "excluded_open_candle_start": "2026-12-11T23:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "recovered_high": 46966.6,
+        "recovered_low": 46714.4,
+        "last_relative_volume_20": 0.8899511169426534,
+        "notes": "Programmatically validated 21 manually transcribed closed tail rows for finite OHLCV, bounds, continuity, timestamp alignment and closure by exchange response time. Older rows not fully validated. Excluded open final row at response time. No open position; cursor unchanged."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+      ],
+      "news_context": {
+        "context": "Dec 11 WSJ reports risk-asset pressure after quarter-point Fed hike; The Block reports Waller remarks on DeFi trust. Full macro calendar, security and news entry gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m response approximately one hour old; 12 current closed intervals missing",
+        "1D, 4H, 1H, 15m endpoints inaccessible, including alternative limits and UTC variants",
+        "Ticker 21m53s stale",
+        "Direct HTTPS DNS resolution failed",
+        "Full news-entry gate and position sizing/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered previous 12 missing closed 5m intervals; another 12 remain missing. Ticker is higher than prior snapshot but neither stale quote nor recovered candles confirm an executable entry. Relative volume below default heuristic. No strategy changes or performance inference; no trades.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

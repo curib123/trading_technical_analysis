@@ -2062,6 +2062,99 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T075226Z",
+      "evaluated_at": "2026-12-12T07:54:13.154Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47570.8,
+        "change_24h": 0.02104,
+        "exchange_timestamp_ms": 1797061243351,
+        "exchange_timestamp": "2026-12-12T07:40:43.351Z",
+        "age_seconds": 809.803,
+        "fresh": false,
+        "bid": 47570.8,
+        "ask": 47570.9,
+        "funding_rate": 0.000056,
+        "high_24h": 47774,
+        "low_24h": 45625,
+        "holding_amount": 36652.43050000058
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical recovery only. Transcribed tail OHLC and base volume from public API response; checked numeric fields, OHLC bounds, nonnegative volume, unique aligned timestamps and continuity. Quote volume and remaining rows not programmatically validated.",
+        "request_time": "2026-12-12T06:52:42.069Z",
+        "response_age_seconds": 3691.085,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 32,
+        "last_closed_candle_end_at_response_time": "2026-12-12T06:50:00.000Z",
+        "last_closed_candle_close": 47509.2,
+        "last_closed_candle_age_seconds": 3853.154,
+        "excluded_open_candle_start": "2026-12-12T06:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "recovered_high": 47618.7,
+        "recovered_low": 47420.3,
+        "latest_closed_base_volume": 27.3895,
+        "prior_20_mean_base_volume": 56.989005000000006,
+        "relative_volume": 0.48061025104754856,
+        "notes": "Historical data cannot establish a new forward entry. The last row was open at API response time and is excluded; no open position to process."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://farside.co.uk/btc/",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://coinmarketcap.com/academy/article/crypto-news-today-dec-11-2026"
+      ],
+      "news_context": {
+        "context": "Dec 9 FOMC statement confirms +25bp to 4–4.25%; Farside Dec 11 reports -197.2M (not independently reconciled). Recent coverage discusses Fed tightening and quantum custody measures. Full news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m historical response missing 12 current closed intervals",
+        "Ticker stale; no observed executable quote after confirmed signal",
+        "1D, 4H, 1H and 15m endpoints inaccessible; alternate 5m endpoints inaccessible",
+        "Direct HTTPS DNS resolution failed",
+        "Full news gate and lot/minimum/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Historical 5m gaps can be recovered on a later run but remain insufficient to reconstruct a forward entry. Latest recovered candle relative volume below default 1.2 heuristic. Persistent data access failure prevents any strategy profitability inference. Dedicated collector remains an unimplemented candidate, no strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

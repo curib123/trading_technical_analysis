@@ -2524,6 +2524,98 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T125227Z",
+      "evaluated_at": "2026-12-12T12:53:45.834Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47703.9,
+        "change_24h": 0.0188,
+        "exchange_timestamp_ms": 1797078147338,
+        "exchange_timestamp": "2026-12-12T12:22:27.338Z",
+        "age_seconds": 1878.496,
+        "fresh": false,
+        "freshness_note": "Ticker precedes latest closed candle; no subsequent executable quote.",
+        "bid": 47703.8,
+        "ask": 47703.9,
+        "funding_rate": 0.000018,
+        "high_24h": 47842.1,
+        "low_24h": 45625,
+        "holding_amount": 36674.284300000574
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Final 26 of 100 returned rows manually transcribed and programmatically checked for continuity, uniqueness, alignment, OHLC bounds, finite nonnegative base/quote volumes; 25 closed, one open excluded; remaining 74 not validated.",
+        "request_time": "2026-12-12T12:51:02.510Z",
+        "response_age_seconds": 163.324,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 25,
+        "last_closed_candle_end_at_response_time": "2026-12-12T12:50:00.000Z",
+        "last_closed_candle_close": 47664.2,
+        "last_closed_candle_age_seconds": 225.834,
+        "excluded_open_candle_start": "2026-12-12T12:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_historical_intervals": 24,
+        "recovered_high": 47772.5,
+        "recovered_low": 47531.6,
+        "latest_closed_base_volume": 100.7389,
+        "prior_20_mean_base_volume": 67.023065,
+        "relative_volume": 1.503048241676205,
+        "notes": "No open position. No retroactive entry. Fresh closed 5m history is available as of the response; ticker is older than latest close. 5m tail only, not a full 200-candle history."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/tickers?productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+        "https://cryptodataapi.com/etf-flows/btc/2026-12",
+        "https://cryptoticker.io/en/crypto-market-december-11-2026/"
+      ],
+      "news_context": {
+        "context": "Dec 11 BTC ETF net outflow $197.2M reported by TFTC and CryptoDataAPI; latter cites Farside and SoSoValue, not necessarily independent confirmation. Dec 11 reporting references Fed rate increase. Full news gate not verified.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Ticker stale and precedes most recent closed 5m candle",
+        "1D, 4H, 1H, 15m candle endpoints unavailable at both requested limits",
+        "Direct HTTPS DNS resolution failed",
+        "Contract specifications and full news gate unverified; no confirmed setup or subsequent executable quote"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 24 contiguous 5m intervals, including current closed candles at response time. Latest 5m volume exceeds 1.2x threshold, but an older ticker cannot serve as a subsequent executable quote and higher-timeframe confirmation remains absent. Intermittent candle recovery does not establish profitability or justify retroactive fills. Dedicated market-data collector remains a candidate infrastructure improvement, not a strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

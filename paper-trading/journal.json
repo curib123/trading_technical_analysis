@@ -1973,6 +1973,95 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T065227Z",
+      "evaluated_at": "2026-12-12T06:53:08.586Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47522.3,
+        "change_24h": 0.01561,
+        "exchange_timestamp_ms": 1797057618271,
+        "exchange_timestamp": "2026-12-12T06:40:18.271Z",
+        "age_seconds": 770.315,
+        "fresh": false,
+        "bid": 47522,
+        "ask": 47522.1,
+        "funding_rate": 0.000073,
+        "high_24h": 47733.9,
+        "low_24h": 45625,
+        "holding_amount": 36645.6732
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Repeated cached response; no new closed rows verified. Four closed tail rows and one open row manually transcribed and checked for OHLC bounds, nonnegative base volume, alignment and continuity; no fresh indicator calculation.",
+        "request_time": "2026-12-12T05:52:43.019Z",
+        "response_age_seconds": 3625.567,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 4,
+        "last_closed_candle_end_at_response_time": "2026-12-12T05:50:00.000Z",
+        "last_closed_candle_close": 47499.3,
+        "last_closed_candle_age_seconds": 3788.586,
+        "excluded_open_candle_start": "2026-12-12T05:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 0,
+        "notes": "Latest row was still open at the exchange response time and cannot be treated as a closed candle even though its scheduled close has now passed. Same response requestTime and tail as previous evaluation. Other rows not revalidated; no position to process."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&limit=100",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://farside.co.uk/btc/",
+        "https://cryptodataapi.com/etf-flows/btc/2026-12",
+        "https://thriveinmarkets.com/markets/bitcoin/"
+      ],
+      "news_context": {
+        "context": "Dec 9 Fed statement confirms +25bp to 4–4.25%. Farside Dec 11 -197.2M is echoed by CryptoDataAPI (which cites Farside); ThriveInMarkets still reports -121.4M partial. Not independent confirmation. Full news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m response is unchanged from previous evaluation and lacks 12 newly closed intervals",
+        "Ticker stale; no observed executable quote after a confirmed signal",
+        "1D, 4H, 1H and 15m endpoints inaccessible; alternative 5m endpoints also unavailable",
+        "Direct HTTPS DNS resolution failed",
+        "Full news gate and lot/minimum/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "A previously current candle response can regress to a stale snapshot on the next evaluation; exchange requestTime and closed-candle boundaries must be verified at every run. No new closed interval, no confirmed signal, no retrospective entry. Operational data collector remains a candidate only; no rule change or profitability inference.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

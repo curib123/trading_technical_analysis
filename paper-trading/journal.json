@@ -3159,6 +3159,97 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T195307Z",
+      "evaluated_at": "2026-12-12T19:53:07.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47738.4,
+        "change_24h": 0.02365,
+        "exchange_timestamp_ms": 1797104288029,
+        "exchange_timestamp": "2026-12-12T19:38:08.029Z",
+        "age_seconds": 898.971,
+        "fresh": false,
+        "bid": 47738,
+        "ask": 47738.1,
+        "bid_size": 1.8334,
+        "ask_size": 2.4894,
+        "funding_rate": 0.000033,
+        "high_24h": 48278.6,
+        "low_24h": 46371.7,
+        "holding_amount": 37124.217700000576
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical only; manually transcribed 22 tail rows from public response; checked timestamps, OHLC bounds and nonnegative volumes programmatically; 21 closed and one open excluded; 78 not validated.",
+        "request_time": "2026-12-12T18:52:47.653Z",
+        "response_age_seconds": 3619.347,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-12T18:50:00.000Z",
+        "last_closed_candle_close": 47695.7,
+        "last_closed_candle_age_seconds": 3787,
+        "excluded_open_candle_start": "2026-12-12T18:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "relative_volume": 0.9954548605685888,
+        "latest_base_volume_btc": 117.3867,
+        "preceding_20_average_volume_btc": 117.922675,
+        "recovered_range_high": 47915.9,
+        "recovered_range_low": 47620.4,
+        "notes": "No positions to manage. No current confirmation."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      ],
+      "news_context": {
+        "context": "Dec 12 The Block reported weekly ETF net inflows of about $571M despite Friday losses; CoinDesk reported derivatives-led recovery and $197.2M Friday ETF outflow. Complete primary-source news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Ticker stale by 898.971 seconds",
+        "12 current closed 5m intervals missing",
+        "Direct HTTPS DNS failure on all requested endpoints; web fallback 1D/4H/1H/15m unavailable at both limits, 5m 200 unavailable",
+        "Contract specifications unavailable",
+        "Complete news gate, structure and position sizing unverified"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 12 historical intervals; latest close 47695.7 and relative volume 0.995x. Delayed ticker 47738.4 cannot establish a current entry. Data blockage persists; no inference about profitability. Dedicated collector remains infrastructure candidate, not a rule change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

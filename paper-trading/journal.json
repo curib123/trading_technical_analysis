@@ -2248,6 +2248,98 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T095226Z",
+      "evaluated_at": "2026-12-12T09:53:26.371Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47604.2,
+        "change_24h": 0.01936,
+        "exchange_timestamp_ms": 1797068935752,
+        "exchange_timestamp": "2026-12-12T09:48:55.752Z",
+        "age_seconds": 270.619,
+        "fresh": false,
+        "bid": 47604.2,
+        "ask": 47604.3,
+        "funding_rate": 0.000005,
+        "high_24h": 47842.1,
+        "low_24h": 45625,
+        "holding_amount": 36492.651500000575
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical recovery only; last 22 source rows manually transcribed and validated programmatically for aligned unique contiguous timestamps, OHLC bounds and nonnegative base/quote volume; 21 closed at source response, one excluded open; other rows not programmatically validated.",
+        "request_time": "2026-12-12T08:52:43.934Z",
+        "response_age_seconds": 3642.437,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-12T08:50:00.000Z",
+        "last_closed_candle_close": 47459.4,
+        "last_closed_candle_age_seconds": 3806.371,
+        "excluded_open_candle_start": "2026-12-12T08:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "recovered_high": 47533.2,
+        "recovered_low": 47349.1,
+        "latest_closed_base_volume": 57.8857,
+        "prior_20_mean_base_volume": 99.29072,
+        "relative_volume": 0.5829920459837536,
+        "notes": "No open position, historical data not used to backdate a trade."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://farside.co.uk/btc/",
+        "https://satoshinakamoto.tv/flows",
+        "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/"
+      ],
+      "news_context": {
+        "context": "Dec 9 FOMC primary statement confirms 25bp increase to 4–4.25%. Secondary Farside-based report of Dec 11 ETF outflow $197.2M is not independent corroboration; Dec 12 CryptoSlate reports exchange inflows during prior selloff, not a current execution signal. Full news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m historical response missing 12 current closed intervals",
+        "Ticker delayed and no confirmed signal or subsequent executable quote",
+        "1D, 4H, 1H, 15m and alternative 5m endpoints inaccessible",
+        "Direct HTTPS DNS resolution failed",
+        "Full news gate and exchange contract lot/minimum/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Twelve historical candles recovered; latest historical relative volume 0.583 below 1.2 heuristic. Ticker delay improved but current candles and higher timeframes remain missing. No completed trades; no evidence about profitability. Dedicated collector remains a candidate infrastructure improvement only.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

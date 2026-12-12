@@ -1785,6 +1785,99 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T045226Z",
+      "evaluated_at": "2026-12-12T04:52:26.000Z",
+      "timestamp_note": "Evaluation start/as-of clock; source ages measured at that time, not commit time.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47540.9,
+        "change_24h": 0.0128,
+        "exchange_timestamp_ms": 1797050263013,
+        "exchange_timestamp": "2026-12-12T04:37:43.013Z",
+        "age_seconds": 882.987,
+        "fresh": false,
+        "bid": 47540.8,
+        "ask": 47540.9,
+        "funding_rate": 0.000066,
+        "high_24h": 47677.5,
+        "low_24h": 45625,
+        "holding_amount": 36639.06550000058,
+        "freshness_note": "14m43s stale; not executable."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Prior gap recovered; latest gap remains.",
+        "request_time": "2026-12-12T03:52:48.070Z",
+        "response_age_seconds": 3577.93,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-12T03:50:00.000Z",
+        "last_closed_candle_close": 47475.1,
+        "last_closed_candle_age_seconds": 3746,
+        "excluded_open_candle_start": "2026-12-12T03:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "recovered_high": 47553.8,
+        "recovered_low": 47350.7,
+        "last_relative_volume_20": 0.6583866848652397,
+        "notes": "21 manually transcribed closed tail rows checked programmatically for contiguous aligned timestamps, OHLC bounds, nonnegative base volume, and closure at response time. Earlier rows not fully validated. Latest candle relative volume below 1.2 heuristic. No position; cursor unchanged."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+        "https://news.bacoor.io/market/2026-12-11/"
+      ],
+      "news_context": {
+        "context": "Reporting continues to cite Fed hike and risk-asset pressure. TFTC daily table still ends Dec 10; Bacoor reports Dec 11 inflow +145.81M, inconsistent with prior unconfirmed snapshots. No corroborated Dec 11 flow accepted; full news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "5m response approximately one hour old; 12 current closed intervals missing",
+        "1D, 4H, 1H, 15m endpoints inaccessible including alternate limit/UTC variants",
+        "Ticker 14m43s stale",
+        "Direct HTTPS DNS resolution failed",
+        "Full news-entry gate and position-sizing/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "12 prior missing intervals recovered, 12 latest intervals missing. The 5m response and ticker remain independently stale despite successful response codes. Relative volume 0.658x on last validated historical closed candle, below 1.2 heuristic; not a forward signal. No retrospective entry, no changes to strategy, no profitability inference. Candidate operational improvement: independent timestamped market data collection; not a strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

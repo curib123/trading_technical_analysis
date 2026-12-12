@@ -3515,7 +3515,7 @@
         "open_positions_after": 0,
         "net_realized_pnl_usdt": 0
       },
-      "lesson": "Recovered 12 historical intervals; relative volume 1.451x versus 1.2x heuristic; current candles missing. Ticker above historical range high does not confirm current breakout/retest. Persistent data-access bottleneck prevents strategy performance measurement. Dedicated collector remains a candidate infrastructure improvement; no strategy change.",
+      "lesson": "Recovered 12 historical intervals; relative volume 1.451x versus 1.2x heuristic; current candles missing. Ticker above $48,000 but below recovered historical range high of $48,084.20 does not confirm current breakout/retest. Persistent data-access bottleneck prevents strategy performance measurement. Dedicated collector remains a candidate infrastructure improvement; no strategy change.",
       "metrics_after": {
         "wins": 0,
         "losses": 0,

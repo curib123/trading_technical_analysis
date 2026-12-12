@@ -1878,6 +1878,101 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T055228Z",
+      "evaluated_at": "2026-12-12T05:52:43.019Z",
+      "timestamp_note": "Run started 05:52:28 UTC; candle response requestTime 05:52:43.019 UTC is used as minimum evidence as-of, not an execution or commit time. Ticker age measured against that response.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47531.6,
+        "change_24h": 0.02021,
+        "exchange_timestamp_ms": 1797053984009,
+        "exchange_timestamp": "2026-12-12T05:39:44.009Z",
+        "age_seconds": 779.01,
+        "fresh": false,
+        "bid": 47531.5,
+        "ask": 47531.6,
+        "funding_rate": 0.000073,
+        "high_24h": 47733.9,
+        "low_24h": 45625,
+        "holding_amount": 36636.8981,
+        "freshness_note": "Stale, non-executable; quote precedes latest closed candle."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Current closed tail recovered and validated; higher timeframes unavailable.",
+        "request_time": "2026-12-12T05:52:43.019Z",
+        "response_age_seconds": 0,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 25,
+        "last_closed_candle_end_at_response_time": "2026-12-12T05:50:00.000Z",
+        "last_closed_candle_close": 47499.3,
+        "last_closed_candle_age_seconds": 163.019,
+        "excluded_open_candle_start": "2026-12-12T05:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_historical_intervals": 24,
+        "recovered_high": 47733.9,
+        "recovered_low": 47415.1,
+        "last_relative_volume_20": 1.8844849460989161,
+        "notes": "Tail OHLC and base volumes manually transcribed from public response; 25 closed rows and one open row checked for bounds, alignment, continuity, nonnegative volume; open row excluded. Timestamp alignment inferred from the visibly sequential API rows. Remaining 74 rows not programmatically validated. No active position, cursor unchanged. Relative volume is heuristic only, not a confirmed signal."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4Hutc&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1Dutc&limit=200",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://farside.co.uk/btc/",
+        "https://cryptoetf.today/en/bitcoin-etf-flows",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+      ],
+      "news_context": {
+        "context": "Fed primary statement confirms Dec 9 +25bp to 4–4.25%; BLS PPI Dec 15 21:30 PHT. Farside now shows Dec 11 -197.2M with all 12 cells numeric, while CryptoETF.today shows -121.4M provisional and TFTC ends Dec 10. Record provider snapshot, not an independently reconciled aggregate. Full news gate incomplete.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "1D, 4H, 1H and 15m requested 200-row endpoints inaccessible including alternate UTC variants",
+        "Ticker 13m19s stale and precedes latest closed candle; no executable quote after signal",
+        "Direct HTTPS DNS resolution failed",
+        "Complete news gate and exchange lot/minimum/margin feasibility not established"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "5m continuity recovered: 24 intervals since prior validated close, no missing closed 5m intervals as of response. Relative volume 1.884x on latest closed candle exceeds 1.2 heuristic but does not establish breakout/retest or higher-timeframe alignment. Independent ticker freshness remains essential. No retrospective trade, no strategy rule changes; dedicated timestamped data collection remains an unimplemented operational candidate. No profitability inference.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

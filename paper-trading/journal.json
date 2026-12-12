@@ -3068,6 +3068,97 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261212T185227Z",
+      "evaluated_at": "2026-12-12T18:52:27.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47661,
+        "change_24h": 0.01827,
+        "exchange_timestamp_ms": 1797100584666,
+        "exchange_timestamp": "2026-12-12T18:36:24.666Z",
+        "age_seconds": 962.334,
+        "fresh": false,
+        "bid": 47660.9,
+        "ask": 47661,
+        "bid_size": 4.3333,
+        "ask_size": 0.0882,
+        "funding_rate": 0.000031,
+        "high_24h": 48278.6,
+        "low_24h": 46371.7,
+        "holding_amount": 37171.52540000058
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical only; manually transcribed 22 tail rows; programmatically validated timestamp spacing, OHLC bounds and nonnegative volumes; 21 closed, one open excluded, 78 not validated.",
+        "request_time": "2026-12-12T17:52:42.657Z",
+        "response_age_seconds": 3584.343,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-12T17:50:00.000Z",
+        "last_closed_candle_close": 47889.6,
+        "last_closed_candle_age_seconds": 3747,
+        "excluded_open_candle_start": "2026-12-12T17:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "relative_volume": 0.6581192075383038,
+        "latest_base_volume_btc": 82.9546,
+        "preceding_20_average_volume_btc": 126.047985,
+        "recovered_range_high": 48019.9,
+        "recovered_range_low": 47771.5,
+        "notes": "No positions to manage; historical data cannot justify a retroactive entry."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      ],
+      "news_context": {
+        "context": "Dec 12 CoinDesk reports derivatives-led rebound despite $197.2m Dec 11 spot ETF outflows. Complete primary-source news/event gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Ticker stale by 962.334 seconds",
+        "12 current closed 5m intervals missing; historical recovery only",
+        "1D, 4H, 1H, 15m endpoints unavailable at both limits; 5m 200 unavailable",
+        "Direct HTTPS DNS resolution failed",
+        "Contract specifications unavailable",
+        "Complete news gate, structure and position sizing unverified"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 12 historical intervals; latest closed candle 47889.6 on 0.658x preceding 20-candle volume. Later stale ticker 47661 is below recovered range low, but missing intervening candles prevent confirmation of a breakdown or retest. No profitability inference. Dedicated collector remains an infrastructure candidate, not a rule change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

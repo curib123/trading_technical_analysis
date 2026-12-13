@@ -3711,6 +3711,98 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T015226Z",
+      "evaluated_at": "2026-12-13T01:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47797.3,
+        "change_24h": 0.00751,
+        "exchange_timestamp_ms": 1797125385950,
+        "exchange_timestamp": "2026-12-13T01:29:45.950Z",
+        "age_seconds": 1360.05,
+        "fresh": null,
+        "bid": 47797.2,
+        "ask": 47797.3,
+        "bid_size": 1.0031,
+        "ask_size": 0.3906,
+        "funding_rate": 0.000023,
+        "high_24h": 48278.6,
+        "low_24h": 47302,
+        "holding_amount": 36516.157100000586,
+        "notes": "Delayed snapshot, not executable; no numerical freshness threshold imposed."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical only: manually transcribed 22 tail rows (timestamp, OHLC, base volume), programmatically validated continuity, alignment, OHLC bounds, nonnegative volume; remaining 78 not validated.",
+        "request_time": "2026-12-13T00:52:58.649Z",
+        "response_age_seconds": 3567.351,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-13T00:50:00.000Z",
+        "last_closed_candle_close": 47703.3,
+        "last_closed_candle_age_seconds": 3746,
+        "excluded_open_candle_start": "2026-12-13T00:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "relative_volume": 1.0219364917322316,
+        "latest_base_volume_btc": 161.6588,
+        "preceding_20_average_volume_btc": 158.18869500000002,
+        "recovered_range_high": 47823.8,
+        "recovered_range_low": 47553.6,
+        "notes": "No open positions; no retrospective fills."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://decrypt.co/?flow=10563",
+        "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9"
+      ],
+      "news_context": {
+        "context": "Decrypt reports Dec 11 ETF net outflow 197.2 million USD; WSJ reports monetary tightening pressure following Fed rate hike. Full primary-source news gate not verified.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS resolution failed for all seven requested endpoints",
+        "Web fallback 1D/4H/1H/15m, 5m limit 200 and contract specifications inaccessible",
+        "Current closed 5m intervals missing",
+        "Delayed ticker; no confirmed signal or subsequent executable quote",
+        "Complete news gate and lot/margin feasibility unverified"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Historical recovery reached 47823.8 intrabar, followed by lower closes; recovered relative volume is not sufficient to establish a current entry without a verified structure and subsequent executable quote. Persistent data failure is an operational finding, not a strategy outcome. Dedicated market-data collector remains a candidate infrastructure improvement; no rule changes.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

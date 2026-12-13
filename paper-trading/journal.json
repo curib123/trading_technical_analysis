@@ -4477,6 +4477,99 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T095226Z",
+      "evaluated_at": "2026-12-13T09:52:43.000Z",
+      "evaluation_started_at": "2026-12-13T09:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 48220.1,
+        "change_24h": 0.01294,
+        "exchange_timestamp_ms": 1797155390335,
+        "exchange_timestamp": "2026-12-13T09:49:50.335Z",
+        "age_seconds": 172.665,
+        "fresh": false,
+        "bid": 48220.1,
+        "ask": 48220.2,
+        "bid_size": 0.5761,
+        "ask_size": 1.5774,
+        "funding_rate": -0.000023,
+        "high_24h": 48719.9,
+        "low_24h": 47371.3,
+        "holding_amount": 36877.020200000596,
+        "notes": "Delayed quote; no confirmed signal or subsequent executable quote."
+      },
+      "validated_timeframes": [
+        "5m historical only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "25 manually transcribed tail rows checked programmatically for finite timestamp/OHLC/base volume, alignment, continuity, OHLC bounds and nonnegative base volume; 24 closed, one open excluded; 75 rows not independently validated.",
+        "request_time": "2026-12-13T08:52:43.154Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-13T08:50:00.000Z",
+        "last_closed_candle_close": 48393.8,
+        "last_closed_candle_age_seconds": 3763,
+        "excluded_open_candle_start": "2026-12-13T08:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "recovered_prior_gap_intervals": 12,
+        "relative_volume": 0.6780250107466625,
+        "latest_base_volume_btc": 61.333,
+        "preceding_20_average_volume_btc": 90.45831500000001,
+        "recent_12_closed_range_high": 48657.7,
+        "recent_12_closed_range_low": 48358,
+        "notes": "Prior missing hour recovered; newest hour absent. Open row at source request time excluded."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://coinucation.com/news/daily-wrap-2026-12-13"
+      ],
+      "news_context": {
+        "context": "BLS calendar accessed and Dec 13 secondary reporting reviewed; complete primary-source macro, security and exchange incident screen not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure; independent 1D/4H/1H/15m candle and contract endpoints inaccessible via fallback.",
+        "5m snapshot one hour delayed with 12 missing current closed intervals. Delayed ticker cannot resolve path or confirm signal.",
+        "Full news gate and lot/margin feasibility not verified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "50 evaluations, all WAIT, no closed trades: forward strategy expectancy remains unmeasured. Ticker fell below the recovered historical local range low but current candles are missing, so no confirmed breakdown/retest. Earlier gap recovery is not a basis for retrospective entry. Infrastructure improvement candidate: dedicated timestamp-validated collector; no change to strategy.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

@@ -5141,6 +5141,101 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T165226Z",
+      "evaluated_at": "2026-12-13T16:53:15.029Z",
+      "evaluation_started_at": "2026-12-13T16:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47711.5,
+        "change_24h": -0.00989,
+        "exchange_timestamp_ms": 1797179309094,
+        "exchange_timestamp": "2026-12-13T16:28:29.094Z",
+        "age_seconds": 1485.935,
+        "fresh": false,
+        "bid": 47711,
+        "ask": 47711.1,
+        "bid_size": 1.1891,
+        "ask_size": 2.3396,
+        "funding_rate": 0.000001,
+        "high_24h": 48719.9,
+        "low_24h": 47371.3,
+        "holding_amount": 36694.082000000606,
+        "notes": "Timestamped but stale snapshot; not current executable evidence."
+      },
+      "validated_timeframes": [
+        "5m historical tail only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "25 manually transcribed tail rows checked programmatically for finite values, aligned timestamps, continuity, OHLC bounds and nonnegative volumes; 24 closed at exchange response time; one open excluded; 75 other rows not independently validated.",
+        "request_time": "2026-12-13T15:52:42.115Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-13T15:50:00.000Z",
+        "last_closed_candle_close": 47778,
+        "last_closed_candle_age_seconds": 3795.029,
+        "excluded_open_candle_start": "2026-12-13T15:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 12,
+        "recovered_prior_gap_intervals": 12,
+        "relative_volume": 0.9665918869256699,
+        "latest_base_volume_btc": 126.5721,
+        "preceding_20_average_volume_btc": 130.946785,
+        "recent_12_closed_range_high": 48033.5,
+        "recent_12_closed_range_low": 47762.5,
+        "notes": "Previous gap recovered, latest hour missing; excluded candle was open when retrieved. No trade fills inferred."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.forex.com/en-au/news-and-analysis/crypto-analysis-bitcoin-struggles-as-litecoin-stands-out/",
+        "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
+      ],
+      "news_context": {
+        "context": "BLS calendar confirms November PPI release December 15 at 08:30 ET (21:30 PHT). Dec 13 reporting describes weak crypto momentum and recent Fed-related volatility. Full gate including exchange/security developments not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct public HTTPS request failed DNS resolution. Both fallback 100/200 higher-timeframe endpoints and contract specifications unavailable; alternate history-candles endpoint inaccessible.",
+        "5m feed remains approximately one hour stale with 12 missing current closed intervals; ticker approximately 25 minutes stale.",
+        "Full news gate and lot/margin feasibility unverified; historical relative volume below threshold."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 12 prior missing closed intervals, but 12 new intervals remain missing. Historical relative volume 0.967x below 1.2x. A stale ticker below historical range low does not establish a closed breakdown or retest. No retrospective entry or profitability evidence. Candidate infrastructure improvement only: timestamp-validated exchange collector; no strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

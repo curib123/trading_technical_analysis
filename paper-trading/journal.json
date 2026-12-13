@@ -4286,6 +4286,103 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T075229Z",
+      "evaluated_at": "2026-12-13T07:52:55.000Z",
+      "evaluation_started_at": "2026-12-13T07:52:29.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 48606.6,
+        "change_24h": 0.02327,
+        "exchange_timestamp_ms": 1797148048942,
+        "exchange_timestamp": "2026-12-13T07:47:28.942Z",
+        "age_seconds": 326.058,
+        "fresh": false,
+        "bid": 48605.9,
+        "ask": 48606,
+        "bid_size": 0.906,
+        "ask_size": 3.6316,
+        "funding_rate": -0.000019,
+        "high_24h": 48719.9,
+        "low_24h": 47349.1,
+        "holding_amount": 36769.085900000595,
+        "notes": "Quote precedes evaluation cutoff by over five minutes; no current confirmed signal or subsequent executable quote."
+      },
+      "validated_timeframes": [
+        "5m historical only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "22 manually transcribed timestamp/OHLC/base-volume rows checked for finite values, alignment, continuity, OHLC bounds and volume; one open row excluded; remaining 78 not independently validated.",
+        "request_time": "2026-12-13T06:52:38.273Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-13T06:50:00.000Z",
+        "last_closed_candle_close": 48459.9,
+        "last_closed_candle_age_seconds": 3775,
+        "excluded_open_candle_start": "2026-12-13T06:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "relative_volume": 0.34562557330720955,
+        "latest_base_volume_btc": 50.1092,
+        "preceding_20_average_volume_btc": 144.98116999999996,
+        "recent_12_closed_range_high": 48648.2,
+        "recent_12_closed_range_low": 48358.4,
+        "notes": "API returned the same request timestamp and last closed candle as evaluation #047; no newly closed intervals verified. Last row was open as of source response, cannot be treated as final despite later evaluation time."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=usdt-futures",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      ],
+      "news_context": {
+        "context": "Dec 9 Fed primary statement raised rate to 4–4.25%; December BLS calendar and Dec 12 The Block ETF report reviewed; weekly inflows reported despite late-week outflows. Complete news and exchange incident gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct public HTTPS failed DNS resolution; alternate 5m, higher-timeframe and contract endpoints inaccessible via web fallback.",
+        "5m response repeated previous evaluation's request timestamp, with 12 missing current closed intervals; no fresh 1H or 5M evidence, no confirmed entry or fresh subsequent quote.",
+        "News gate and lot/margin feasibility unverified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "After two consecutive checks with current 5m continuity, the candle feed regressed to the prior snapshot. A newer ticker cannot reconstruct missing closed candles or confirm volume/retest. Historical relative volume remains 0.346; no new market signal evaluated. No closed trades or expectancy evidence. Dedicated collector remains an unimplemented infrastructure candidate; rules unchanged.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

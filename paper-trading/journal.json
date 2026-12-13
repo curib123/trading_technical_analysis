@@ -3990,6 +3990,96 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T045226Z",
+      "evaluated_at": "2026-12-13T04:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47981.9,
+        "change_24h": 0.00953,
+        "exchange_timestamp_ms": 1797136582258,
+        "exchange_timestamp": "2026-12-13T04:36:22.258Z",
+        "age_seconds": 963.742,
+        "fresh": null,
+        "bid": 47981.8,
+        "ask": 47981.9,
+        "bid_size": 1.5138,
+        "ask_size": 0.9274,
+        "funding_rate": 0.000002,
+        "high_24h": 48278.6,
+        "low_24h": 47349.1,
+        "holding_amount": 36709.64550000059,
+        "notes": "Delayed quote; no confirmed signal or subsequent executable quote; no numerical freshness threshold imposed."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical only; 22 manually transcribed tail OHLC and base-volume rows validated for continuity, alignment, bounds and volume; remaining 78 not checked.",
+        "request_time": "2026-12-13T03:52:57.331Z",
+        "response_age_seconds": 3568.669,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-13T03:50:00.000Z",
+        "last_closed_candle_close": 47993.8,
+        "last_closed_candle_age_seconds": 3746,
+        "excluded_open_candle_start": "2026-12-13T03:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "relative_volume": 0.6076809608669568,
+        "latest_base_volume_btc": 36.8995,
+        "preceding_20_average_volume_btc": 60.72183,
+        "recovered_range_high": 48124.5,
+        "recovered_range_low": 47882.8,
+        "notes": "Open at response time excluded; no retroactive fills."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      ],
+      "news_context": {
+        "context": "Dec 12 report on US spot BTC ETF weekly net inflows $570.9m; fresh news search attempted but complete primary-source screen not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure for all requested timeframes, ticker and contracts.",
+        "Web fallback higher timeframes and contract specifications inaccessible; only delayed ticker and historical 5m response recovered.",
+        "Missing current closed intervals, confirmed structure/retest and subsequent executable quote.",
+        "News gate incomplete; lot and margin feasibility unverified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Historical 5m rally reversed part of its gains; latest historical relative volume below threshold, delayed ticker inside historical range. No forward entry justified; recurring acquisition failure does not establish strategy expectancy. Candidate improvement: timestamped collector, not implemented; no rule changes.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

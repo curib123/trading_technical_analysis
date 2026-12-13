@@ -3619,6 +3619,98 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T005226Z",
+      "evaluated_at": "2026-12-13T00:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47702.6,
+        "change_24h": 0.00971,
+        "exchange_timestamp_ms": 1797121646441,
+        "exchange_timestamp": "2026-12-13T00:27:26.441Z",
+        "age_seconds": 1499.559,
+        "fresh": null,
+        "bid": 47702.5,
+        "ask": 47702.6,
+        "bid_size": 1.3722,
+        "ask_size": 0.8084,
+        "funding_rate": 0.000035,
+        "high_24h": 48278.6,
+        "low_24h": 47121.6,
+        "holding_amount": 36522.95710000059,
+        "notes": "Delayed snapshot, not executable. No new numerical threshold imposed."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Historical only: manually transcribed 22 tail rows (timestamp, OHLC, base volume); validated continuity, alignment, OHLC bounds and nonnegative volume. Remaining 78 unvalidated.",
+        "request_time": "2026-12-12T23:52:59.308Z",
+        "response_age_seconds": 3566.692,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 21,
+        "last_closed_candle_end_at_response_time": "2026-12-12T23:50:00.000Z",
+        "last_closed_candle_close": 47555.4,
+        "last_closed_candle_age_seconds": 3746,
+        "excluded_open_candle_start": "2026-12-12T23:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_historical_intervals": 12,
+        "relative_volume": 0.2016461699466794,
+        "latest_base_volume_btc": 30.5128,
+        "preceding_20_average_volume_btc": 151.31851999999998,
+        "recovered_range_high": 48110.2,
+        "recovered_range_low": 47371.3,
+        "notes": "No positions to manage; no retrospective fills."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      ],
+      "news_context": {
+        "context": "Fed confirms Dec 8–9 meeting and Dec 9 statement. CoinDesk Dec 12 describes derivatives-led recovery and Friday ETF outflows. Complete primary-source news screening not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failed for seven endpoints",
+        "Web fallback higher timeframes, 5m limit 200 and contract specification inaccessible",
+        "12 current closed 5m intervals missing",
+        "Delayed ticker; no confirmed signal or subsequent executable quote",
+        "Complete news gate and lot/margin feasibility unverified"
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered historical candles show a selloff from above 48000 with elevated volume on the 47481 close, followed by consolidation; current retest and direction cannot be confirmed. No retroactive entry. Data collection remains the bottleneck, not evidence of strategy performance. Candidate infrastructure improvement only: dedicated collector; rules unchanged.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

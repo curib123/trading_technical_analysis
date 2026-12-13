@@ -5333,6 +5333,102 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T185227Z",
+      "evaluated_at": "2026-12-13T18:53:07.727Z",
+      "evaluation_started_at": "2026-12-13T18:52:27.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 48040.7,
+        "change_24h": 0.00782,
+        "exchange_timestamp_ms": 1797186582821,
+        "exchange_timestamp": "2026-12-13T18:29:42.821Z",
+        "age_seconds": 1404.906,
+        "fresh": false,
+        "bid": 48040.6,
+        "ask": 48040.7,
+        "bid_size": 1.7647,
+        "ask_size": 0.9274,
+        "funding_rate": 0.000019,
+        "high_24h": 48719.9,
+        "low_24h": 47371.3,
+        "holding_amount": 37064.95830000061,
+        "notes": "Stale quote; not executable."
+      },
+      "validated_timeframes": [
+        "5m previously validated closed tail only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Returned same 100-row snapshot with identical requestTime and terminal candles as preceding evaluation; previously validated 24 closed tail rows retained as historical evidence only, no new independent full-row validation. One open row excluded; remaining 75 rows not independently validated.",
+        "request_time": "2026-12-13T17:52:41.984Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-13T17:50:00.000Z",
+        "last_closed_candle_close": 47875.9,
+        "last_closed_candle_age_seconds": 3787.727,
+        "excluded_open_candle_start": "2026-12-13T17:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "recovered_prior_gap_intervals": 0,
+        "relative_volume": 0.478721786158829,
+        "latest_base_volume_btc": 72.5474,
+        "preceding_20_average_volume_btc": 151.54397,
+        "recent_12_closed_range_high": 47920,
+        "recent_12_closed_range_low": 47561.4,
+        "notes": "Repeated stale exchange response; do not treat previously open row as closed without a fresh exchange response. No current confirmation or retrospective fill."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+        "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      ],
+      "news_context": {
+        "context": "Dec 12 CoinDesk reports derivatives-led rebound with Friday spot ETF outflows; Dec 13 CryptoTicker reports weekly recovery amid Fed tightening. Macro and security screening incomplete.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure; 1D/4H/1H/15m and contract specification endpoints unavailable; 5m 200-row and history endpoints unavailable.",
+        "100-row 5m endpoint returned same stale response as prior evaluation; 12 current closed intervals missing; ticker stale.",
+        "No verified current signal, complete news gate or position-sizing feasibility."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Repeated candle snapshot after temporary recovery confirms persistent acquisition instability. Higher ticker price alone does not validate breakout, retest or volume. Preserve original strategy and require timestamp-validated collector as candidate infrastructure improvement, not a rule change. No profitability evidence.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

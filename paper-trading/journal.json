@@ -5044,6 +5044,103 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T155226Z",
+      "evaluated_at": "2026-12-13T15:52:50.898Z",
+      "evaluation_started_at": "2026-12-13T15:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47853.6,
+        "change_24h": -0.00584,
+        "exchange_timestamp_ms": 1797175618820,
+        "exchange_timestamp": "2026-12-13T15:26:58.820Z",
+        "age_seconds": 1552.078,
+        "fresh": false,
+        "bid": 47853.6,
+        "ask": 47853.7,
+        "bid_size": 0.0859,
+        "ask_size": 2.3951,
+        "funding_rate": 0.00001,
+        "high_24h": 48719.9,
+        "low_24h": 47371.3,
+        "holding_amount": 36731.08370000061,
+        "notes": "Cached quote; not current execution evidence."
+      },
+      "validated_timeframes": [
+        "5m historical tail only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "25 manually transcribed tail rows programmatically checked for finite values, alignment, continuity, OHLC bounds, nonnegative base and quote volume; 24 closed at exchange response time, one open excluded, remaining 75 rows not independently checked.",
+        "request_time": "2026-12-13T14:52:46.747Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-13T14:50:00.000Z",
+        "last_closed_candle_close": 47865.1,
+        "last_closed_candle_age_seconds": 3770.898,
+        "excluded_open_candle_start": "2026-12-13T14:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 12,
+        "recovered_prior_gap_intervals": 12,
+        "relative_volume": 0.28647537265280604,
+        "latest_base_volume_btc": 53.0626,
+        "preceding_20_average_volume_btc": 185.22569500000003,
+        "recent_12_closed_range_high": 47997.9,
+        "recent_12_closed_range_low": 47736.7,
+        "notes": "Prior missing hour recovered; current hour absent. Open candle at response time cannot be treated as closed."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://farside.co.uk/btc/",
+        "https://www.kriptofoni.com/en/bitcoin-etf-571-million-weekly-inflows/",
+        "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
+      ],
+      "news_context": {
+        "context": "BLS calendar and Farside flow page retrieved; Dec 13 secondary reports describe roughly $571m weekly ETF inflows and recent Fed-driven volatility. Full news gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure; fallback 1D/4H/1H/15m and contract endpoints inaccessible.",
+        "5m snapshot approximately one hour old; current closed intervals absent; ticker stale.",
+        "Full news gate and lot/margin feasibility not verified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 12 prior missing closed intervals, but the next 12 remain absent. Historical volume below threshold, and a ticker alone cannot verify setup or fills. No completed trade; no profitability evidence. Candidate infrastructure improvement only: timestamp-validated public exchange collector. No strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

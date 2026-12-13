@@ -4850,6 +4850,100 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T135226Z",
+      "evaluated_at": "2026-12-13T13:53:22.949Z",
+      "evaluation_started_at": "2026-12-13T13:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47795.8,
+        "change_24h": 0.00001,
+        "exchange_timestamp_ms": 1797168234722,
+        "exchange_timestamp": "2026-12-13T13:23:54.722Z",
+        "age_seconds": 1768.227,
+        "fresh": false,
+        "bid": 47795.7,
+        "ask": 47795.8,
+        "bid_size": 2.8081,
+        "ask_size": 0.1771,
+        "funding_rate": 0.000029,
+        "high_24h": 48719.9,
+        "low_24h": 47371.3,
+        "holding_amount": 36974.203900000604,
+        "notes": "Stale ticker precedes latest closed candle; not an executable subsequent quote."
+      },
+      "validated_timeframes": [
+        "5m tail only"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "25 manually transcribed tail rows checked for finite values, aligned unique continuous timestamps, OHLC bounds and nonnegative volume; 24 closed, one open excluded at response time; other 75 rows not independently checked.",
+        "request_time": "2026-12-13T13:52:47.969Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-13T13:50:00.000Z",
+        "last_closed_candle_close": 47997.9,
+        "last_closed_candle_age_seconds": 202.949,
+        "excluded_open_candle_start": "2026-12-13T13:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_intervals_since_previous_cutoff": 24,
+        "recovered_prior_gap_intervals": 12,
+        "relative_volume": 2.219180260720173,
+        "latest_base_volume_btc": 345.0886,
+        "preceding_20_average_volume_btc": 155.502735,
+        "recent_12_closed_range_high": 48082,
+        "recent_12_closed_range_low": 47668.8,
+        "notes": "Current and prior missing intervals recovered; historical and current closed bars are evidence only, no retroactive entry."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/",
+        "https://www.kriptofoni.com/en/bitcoin-etf-571-million-weekly-inflows/"
+      ],
+      "news_context": {
+        "context": "BLS calendar retrieved; secondary reporting describes Fed hike and positive weekly ETF flows; full primary-source macro, security and exchange news gate not verified.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure; 1D/4H/1H/15m and contract specification endpoints inaccessible through fallback.",
+        "Ticker approximately 29 minutes old and predates latest closed bar; no subsequent executable quote.",
+        "Full news gate and lot/margin feasibility not verified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "5m continuity recovered through 13:50 UTC and latest volume exceeds threshold; this is not sufficient for entry without higher-timeframe confirmation and a subsequent executable quote. 54 evaluations all WAIT; no closed trades; profitability unmeasured. No strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

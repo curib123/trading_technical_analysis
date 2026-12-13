@@ -4080,6 +4080,114 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261213T055226Z",
+      "evaluated_at": "2026-12-13T05:52:55.233Z",
+      "evaluation_started_at": "2026-12-13T05:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 48433.5,
+        "change_24h": 0.019,
+        "exchange_timestamp_ms": 1797140386543,
+        "exchange_timestamp": "2026-12-13T05:39:46.543Z",
+        "age_seconds": 788.69,
+        "fresh": null,
+        "bid": 48433.4,
+        "ask": 48433.5,
+        "bid_size": 2.6276,
+        "ask_size": 1.3036,
+        "funding_rate": -0.000005,
+        "high_24h": 48719.9,
+        "low_24h": 47349.1,
+        "holding_amount": 36613.77140000059,
+        "notes": "Delayed relative to candle evidence cutoff; predates latest closed candles; no fresh subsequent executable quote. No invented numerical freshness threshold."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Current closed tail recovered; 31 manually transcribed timestamp/OHLC/base-volume rows checked for alignment, continuity, finite values, OHLC bounds and volume; 69 remaining rows unvalidated; 1 open row excluded.",
+        "request_time": "2026-12-13T05:52:55.233Z",
+        "response_age_seconds": 0,
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 30,
+        "last_closed_candle_end_at_response_time": "2026-12-13T05:50:00.000Z",
+        "last_closed_candle_close": 48503.4,
+        "last_closed_candle_age_seconds": 175.233,
+        "excluded_open_candle_start": "2026-12-13T05:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_historical_intervals": 24,
+        "relative_volume": 0.8620160764472841,
+        "latest_base_volume_btc": 162.2691,
+        "preceding_20_average_volume_btc": 188.24370500000003,
+        "recovered_range_high": 48719.9,
+        "recovered_range_low": 47882.4,
+        "spike": {
+          "start": "2026-12-13T05:00:00.000Z",
+          "close_time": "2026-12-13T05:05:00.000Z",
+          "open": 48076.5,
+          "high": 48719.9,
+          "low": 48076.5,
+          "close": 48390,
+          "base_volume_btc": 1924.4851,
+          "preceding_20_mean_btc": 62.608174999999996,
+          "relative_volume": 30.738559301560862
+        },
+        "notes": "Evidence cutoff equals candle API request time, 29.233 seconds after scheduled start; age is measured at evidence cutoff, not commit time. Current 5m evidence only; no independent higher-timeframe feed and no subsequent executable ticker after latest candles. No retrospective entry."
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+        "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      ],
+      "news_context": {
+        "context": "Fed raised rate to 4–4.25% December 9; BLS PPI due December 15 08:30 EST (21:30 PHT); Dec 11 ETF net outflows $197.2m, month-to-date $804.5m net outflow per TFTC; Dec 12 reporting on cryptography risk. News search and Fed/BLS primary checks performed; complete entry gate not established.",
+        "gate": "Partial"
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure for all requested timeframes, ticker and contracts.",
+        "Independent 1D/4H/1H/15m and contract specifications unavailable via web fallback; 5m closed tail recovered through evaluation cutoff but limited history validated.",
+        "Ticker precedes latest closed 5m candles; higher-timeframe structure, confirmed retest, and subsequent executable quote not established.",
+        "Complete news gate and lot/margin feasibility unverified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Material data improvement: recovered 24 previously unverified 5m intervals through the latest completed interval at evidence cutoff; unusually high volume price expansion at 05:00 UTC does not justify chasing or retrospectively opening a trade. Ticker still delayed; higher-timeframe and contract gaps remain. Candidate infrastructure improvement: dedicated timestamped market-data collector, not implemented; no strategy changes or performance conclusions.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

@@ -12852,6 +12852,314 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261214T205226Z",
+      "evaluated_at": "2026-12-14T20:52:38.777Z",
+      "evaluation_started_at": "2026-12-14T20:52:26.000Z",
+      "timestamp_note": "As-of latest retrieved exchange requestTime, before subsequent journal write.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46566.7,
+        "change_24h": -0.02869,
+        "exchange_timestamp_ms": 1797281085933,
+        "exchange_timestamp": "2026-12-14T20:44:45.933Z",
+        "age_seconds": 472.844,
+        "fresh": false,
+        "bid": 46566.7,
+        "ask": 46566.8,
+        "bid_size": 4.8069,
+        "ask_size": 0.0122,
+        "high_24h": 48017.8,
+        "low_24h": 46436,
+        "funding_rate": 0.000081,
+        "holding_amount": 37102.60550000051,
+        "notes": "Public Bitget web response; quote predates last closed 5m candle, cannot serve as post-signal execution quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "100 returned rows; 24 manually transcribed closed tail rows programmatically checked for OHLC bounds, continuity, finite nonnegative volume, closure and exact overlap; one open row excluded; 75 earlier rows not independently validated.",
+        "request_time": "2026-12-14T20:52:38.777Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-14T20:50:00.000Z",
+        "last_closed_candle_close": 46577.3,
+        "last_closed_candle_age_seconds": 158.777,
+        "excluded_open_candle_start": "2026-12-14T20:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_intervals_since_previous_cutoff": 12,
+        "recovered_prior_gap_intervals": 0,
+        "overlap_verified_rows": 12,
+        "relative_volume": 0.3612788434325146,
+        "preceding_20_average_volume": 96.972465,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797274200000,
+            46695.8,
+            46778.3,
+            46691.5,
+            46743.8,
+            82.7886,
+            3870048.28714
+          ],
+          [
+            1797274500000,
+            46743.8,
+            46781.5,
+            46684,
+            46709.9,
+            94.0935,
+            4397687.46554
+          ],
+          [
+            1797274800000,
+            46709.9,
+            46752.6,
+            46691.2,
+            46698.8,
+            38.5757,
+            1802280.2087
+          ],
+          [
+            1797275100000,
+            46698.8,
+            46707.1,
+            46611.1,
+            46692.4,
+            114.8579,
+            5359852.9071
+          ],
+          [
+            1797275400000,
+            46692.4,
+            46707.5,
+            46624.1,
+            46687.9,
+            133.3658,
+            6225011.61189
+          ],
+          [
+            1797275700000,
+            46687.9,
+            46752.4,
+            46677.3,
+            46752.3,
+            44.0624,
+            2058540.78557
+          ],
+          [
+            1797276000000,
+            46752.3,
+            46752.4,
+            46674.8,
+            46738.7,
+            73.1704,
+            3418805.46287
+          ],
+          [
+            1797276300000,
+            46738.7,
+            46759,
+            46676.4,
+            46707.7,
+            25.4278,
+            1187849.18074
+          ],
+          [
+            1797276600000,
+            46707.7,
+            46759.1,
+            46692.1,
+            46744,
+            17.1442,
+            801173.44268
+          ],
+          [
+            1797276900000,
+            46744,
+            46760,
+            46692.8,
+            46759.9,
+            84.5686,
+            3951374.55885
+          ],
+          [
+            1797277200000,
+            46759.9,
+            46850.3,
+            46716.4,
+            46813.8,
+            206.1757,
+            9653425.81758
+          ],
+          [
+            1797277500000,
+            46813.8,
+            46823.5,
+            46703.8,
+            46749,
+            54.363,
+            2541858.86899
+          ],
+          [
+            1797277800000,
+            46749,
+            46774,
+            46703.7,
+            46722.4,
+            21.434,
+            1001713.62167
+          ],
+          [
+            1797278100000,
+            46722.4,
+            46797.3,
+            46719.2,
+            46792.7,
+            26.878,
+            1256855.37488
+          ],
+          [
+            1797278400000,
+            46792.7,
+            46866.7,
+            46759.7,
+            46759.7,
+            61.6139,
+            2884806.07815
+          ],
+          [
+            1797278700000,
+            46759.7,
+            46778.2,
+            46640.8,
+            46640.8,
+            80.7039,
+            3768693.10908
+          ],
+          [
+            1797279000000,
+            46640.8,
+            46653.4,
+            46547.8,
+            46576,
+            257.0713,
+            11981283.74158
+          ],
+          [
+            1797279300000,
+            46576,
+            46599.5,
+            46504,
+            46572.6,
+            89.2836,
+            4157145.51181
+          ],
+          [
+            1797279600000,
+            46572.6,
+            46609.1,
+            46514,
+            46604.4,
+            184.7228,
+            8600165.21624
+          ],
+          [
+            1797279900000,
+            46604.4,
+            46611.3,
+            46508.1,
+            46597.3,
+            201.6982,
+            9389144.50786
+          ],
+          [
+            1797280200000,
+            46597.3,
+            46612,
+            46530,
+            46534.1,
+            58.4099,
+            2720150.86323
+          ],
+          [
+            1797280500000,
+            46534.1,
+            46638.5,
+            46533.2,
+            46611.1,
+            77.1453,
+            3595256.22641
+          ],
+          [
+            1797280800000,
+            46611.1,
+            46613.9,
+            46566.7,
+            46572.8,
+            127.3526,
+            5933140.93263
+          ],
+          [
+            1797281100000,
+            46572.8,
+            46621,
+            46562.8,
+            46577.3,
+            35.0341,
+            1632070.9221
+          ]
+        ],
+        "local_range_high": 46866.7,
+        "local_range_low": 46504
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://www.bls.gov/ppi/",
+        "https://finance.yahoo.com/markets/article/bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-150500872.html"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS confirms November PPI Dec 15 at 13:30 UTC (21:30 PHT); Yahoo Finance Dec 14 reports more Fed tightening concerns. Full news gate not established."
+      },
+      "blockers": [
+        "Direct Bitget HTTPS candle request failed DNS; higher timeframe 1D/4H/1H/15m and contract specs inaccessible via web, including alternate 1H/15m and V3 requests.",
+        "Historical quote predates latest closed candle; higher-timeframe alignment, retest, post-signal executable quote, minimum net RR and order/margin feasibility not verified; latest relative volume below 1.2; news gate partial."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "New 5m candles span 46504–46866.7. Price closed below prior local support 46611.1 and subsequent closes remained below it except a close exactly at 46611.1; no verified higher-timeframe context or confirmed retest/executable quote. This is evidence of local weakness, not a hypothetical trade result. Persistent data availability limits strategy validation; no rule changes.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

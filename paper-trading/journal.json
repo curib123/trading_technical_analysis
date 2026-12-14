@@ -9166,6 +9166,206 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261214T085228Z",
+      "evaluated_at": "2026-12-14T08:53:06.516Z",
+      "evaluation_started_at": "2026-12-14T08:52:28.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 47130.6,
+        "change_24h": -0.02618,
+        "exchange_timestamp_ms": 1797236825937,
+        "exchange_timestamp": "2026-12-14T08:27:05.937Z",
+        "age_seconds": 1560.579,
+        "fresh": false,
+        "bid": 47130.5,
+        "ask": 47130.6,
+        "bid_size": 3.1345,
+        "ask_size": 0.2508,
+        "high_24h": 48448.4,
+        "low_24h": 47030.7,
+        "funding_rate": 0.000064,
+        "holding_amount": 37076.97840000061,
+        "notes": "Stale ticker, historical observation only; no executable quote."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Stale response identical in request timestamp to previous run. Manually transcribed 13 tail rows; 12 closed validated for continuity, alignment, bounds, finite values and exact overlap; one open at response time excluded; 87 other rows not independently validated. No new closed candle evidence.",
+        "request_time": "2026-12-14T07:52:39.780Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 12,
+        "last_closed_candle_end_at_response_time": "2026-12-14T07:50:00.000Z",
+        "last_closed_candle_close": 47300,
+        "last_closed_candle_age_seconds": 3786.516,
+        "excluded_open_candle_start": "2026-12-14T07:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "recovered_prior_gap_intervals": 0,
+        "overlap_verified_rows": 12,
+        "relative_volume": null,
+        "preceding_20_average_base_volume": null,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797231000000,
+            47500.8,
+            47581,
+            47494.2,
+            47524.2,
+            75.5021,
+            3589909.90385
+          ],
+          [
+            1797231300000,
+            47524.2,
+            47539.7,
+            47440.7,
+            47444.1,
+            51.5721,
+            2449017.49278
+          ],
+          [
+            1797231600000,
+            47444.1,
+            47476.1,
+            47362.1,
+            47476.1,
+            215.4618,
+            10211999.63584
+          ],
+          [
+            1797231900000,
+            47476.1,
+            47577.7,
+            47472.4,
+            47562.4,
+            133.5016,
+            6345548.72269
+          ],
+          [
+            1797232200000,
+            47562.4,
+            47577,
+            47506.8,
+            47514.3,
+            38.7884,
+            1843897.90613
+          ],
+          [
+            1797232500000,
+            47514.3,
+            47529.4,
+            47461.8,
+            47475.5,
+            49.9958,
+            2374606.94212
+          ],
+          [
+            1797232800000,
+            47475.5,
+            47475.5,
+            47277.4,
+            47301.2,
+            237.3645,
+            11238398.87996
+          ],
+          [
+            1797233100000,
+            47301.2,
+            47313.9,
+            47212.3,
+            47265.5,
+            237.7456,
+            11235034.02361
+          ],
+          [
+            1797233400000,
+            47265.5,
+            47418.6,
+            47264.3,
+            47402.2,
+            137.4593,
+            6507645.44557
+          ],
+          [
+            1797233700000,
+            47402.2,
+            47557,
+            47401.2,
+            47512.9,
+            131.8279,
+            6261517.66822
+          ],
+          [
+            1797234000000,
+            47512.9,
+            47512.9,
+            47318.5,
+            47318.6,
+            167.1384,
+            7919011.41858
+          ],
+          [
+            1797234300000,
+            47318.6,
+            47368,
+            47289.8,
+            47300,
+            184.6354,
+            8737539.21111
+          ]
+        ],
+        "local_range_high": 47581,
+        "local_range_low": 47212.3
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=usdt-futures",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://ph.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-2751137"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS confirms November PPI Dec 15 13:30 UTC / 21:30 PHT. Dec 14 market reporting discusses rates and cryptographic concerns; complete news gate not established."
+      },
+      "blockers": [
+        "Direct API DNS resolution failed. 1D/4H/1H/15m candles, alternative 5m endpoints and contract specifications inaccessible.",
+        "5m snapshot stale; 12 closed intervals missing. Ticker stale; no forward executable quote, verified multi-timeframe setup, sizing or complete news gate."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Twelve overlapping closed rows exactly match the prior record, but no new interval is verified; the partial candle from the prior response is not promoted to closed. Ticker is below historical range, but a stale snapshot cannot establish a current breakdown, volume, retest or fill. Data-access failure persists; no inference about profitability and no strategy changes.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

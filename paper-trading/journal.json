@@ -9779,6 +9779,310 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261214T105227Z",
+      "evaluated_at": "2026-12-14T10:52:59.434Z",
+      "evaluation_started_at": "2026-12-14T10:52:27.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46805.5,
+        "change_24h": -0.02058,
+        "exchange_timestamp_ms": 1797244184992,
+        "exchange_timestamp": "2026-12-14T10:29:44.992Z",
+        "age_seconds": 1394.442,
+        "fresh": false,
+        "bid": 46805.4,
+        "ask": 46805.5,
+        "bid_size": 6.5394,
+        "ask_size": 0.0509,
+        "high_24h": 48149.7,
+        "low_24h": 46753.7,
+        "funding_rate": 0.0001,
+        "holding_amount": 37536.17440000062,
+        "notes": "Stale historical observation; predates most recent closed candle, not executable."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "25 tail rows manually transcribed, 24 closed validated programmatically for continuity, alignment, OHLC bounds, finite values, nonnegative volume and exact overlap; one open row excluded. Remaining 75 of 100 returned rows not independently validated.",
+        "request_time": "2026-12-14T10:52:42.215Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 24,
+        "last_closed_candle_end_at_response_time": "2026-12-14T10:50:00.000Z",
+        "last_closed_candle_close": 46912.8,
+        "last_closed_candle_age_seconds": 179.434,
+        "excluded_open_candle_start": "2026-12-14T10:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_intervals_since_previous_cutoff": 12,
+        "recovered_prior_gap_intervals": 0,
+        "overlap_verified_rows": 12,
+        "relative_volume": 0.8659399087951746,
+        "preceding_20_average_base_volume": 140.33468,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797238200000,
+            46952.1,
+            47083.4,
+            46952.1,
+            46999.4,
+            283.5076,
+            13335350.29032
+          ],
+          [
+            1797238500000,
+            46999.4,
+            47064.4,
+            46966.5,
+            47027.3,
+            111.4906,
+            5241757.52928
+          ],
+          [
+            1797238800000,
+            47027.3,
+            47039.6,
+            46870,
+            46890.9,
+            235.0745,
+            11031070.55842
+          ],
+          [
+            1797239100000,
+            46890.9,
+            46927.4,
+            46784.4,
+            46919.7,
+            370.9996,
+            17377277.53066
+          ],
+          [
+            1797239400000,
+            46919.7,
+            46975,
+            46888.3,
+            46972.1,
+            86.9323,
+            4080697.00162
+          ],
+          [
+            1797239700000,
+            46972.1,
+            47044.1,
+            46972,
+            47043.1,
+            178.0516,
+            8369431.87698
+          ],
+          [
+            1797240000000,
+            47043.1,
+            47067.6,
+            46949.1,
+            46949.1,
+            136.2131,
+            6405020.88231
+          ],
+          [
+            1797240300000,
+            46949.1,
+            46954.8,
+            46872.1,
+            46915.8,
+            86.7545,
+            4070178.94323
+          ],
+          [
+            1797240600000,
+            46915.8,
+            46915.9,
+            46786.3,
+            46825.6,
+            149.8594,
+            7018268.28794
+          ],
+          [
+            1797240900000,
+            46825.6,
+            46854.1,
+            46753.7,
+            46804.1,
+            198.4877,
+            9285930.35795
+          ],
+          [
+            1797241200000,
+            46804.1,
+            46847.8,
+            46771.7,
+            46812.1,
+            146.8115,
+            6872243.54719
+          ],
+          [
+            1797241500000,
+            46812.1,
+            46863,
+            46800,
+            46837.5,
+            96.3473,
+            4512218.39425
+          ],
+          [
+            1797241800000,
+            46837.5,
+            46863,
+            46807.2,
+            46810.2,
+            83.1145,
+            3892623.95837
+          ],
+          [
+            1797242100000,
+            46810.2,
+            46858,
+            46781.3,
+            46839.1,
+            237.409,
+            11116192.57697
+          ],
+          [
+            1797242400000,
+            46839.1,
+            46943,
+            46812.4,
+            46897,
+            268.3737,
+            12585214.68324
+          ],
+          [
+            1797242700000,
+            46897,
+            46911,
+            46846.5,
+            46908.6,
+            127.8876,
+            5996654.66189
+          ],
+          [
+            1797243000000,
+            46908.6,
+            46938.7,
+            46870.6,
+            46889.6,
+            111.9492,
+            5251716.84297
+          ],
+          [
+            1797243300000,
+            46889.6,
+            46912.5,
+            46840,
+            46858.8,
+            55.7217,
+            2611733.10795
+          ],
+          [
+            1797243600000,
+            46858.8,
+            46899.6,
+            46783.1,
+            46899.5,
+            84.1702,
+            3942956.30817
+          ],
+          [
+            1797243900000,
+            46899.5,
+            46946.8,
+            46793.2,
+            46825.4,
+            97.472,
+            4569128.6113
+          ],
+          [
+            1797244200000,
+            46825.4,
+            46857.3,
+            46782.1,
+            46840,
+            116.6512,
+            5460256.05789
+          ],
+          [
+            1797244500000,
+            46840,
+            46880.7,
+            46821,
+            46872.7,
+            50.1774,
+            2350920.07002
+          ],
+          [
+            1797244800000,
+            46872.7,
+            46933,
+            46872.6,
+            46933,
+            123.3101,
+            5784951.97229
+          ],
+          [
+            1797245100000,
+            46933,
+            46954.9,
+            46870.4,
+            46912.8,
+            121.5214,
+            5701793.51838
+          ]
+        ],
+        "local_range_high": 46954.9,
+        "local_range_low": 46781.3
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://financefeeds.com/bitcoin-holds-near-47000-as-etf-demand-recovers-but-fed-tightening-weighs-on-sentiment/"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS November PPI Dec 15 13:30 UTC / 21:30 PHT. Dec 14 reporting notes mixed ETF demand and Fed tightening. Full news gate not established."
+      },
+      "blockers": [
+        "Direct HTTPS DNS resolution failed; web access to 1D/4H/1H/15m and contract specs failed.",
+        "Ticker stale and predates latest closed candle. Latest relative volume below 1.2; higher timeframe alignment, structural trigger, net RR, sizing and full news gate not verified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "All 12 new closed 5m intervals verified; latest close rebounded modestly from preceding evaluation but remains below prior support 47212.3. This does not establish a confirmed entry. Persistent data-access issues prevent evaluating strategy profitability; no rules changed.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

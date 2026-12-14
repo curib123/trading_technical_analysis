@@ -9366,6 +9366,419 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261214T095226Z",
+      "evaluated_at": "2026-12-14T09:53:35.530Z",
+      "evaluation_started_at": "2026-12-14T09:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 46909.6,
+        "change_24h": -0.02834,
+        "exchange_timestamp_ms": 1797240551875,
+        "exchange_timestamp": "2026-12-14T09:29:11.875Z",
+        "age_seconds": 1463.655,
+        "fresh": false,
+        "bid": 46909.6,
+        "ask": 46909.7,
+        "bid_size": 0.4429,
+        "ask_size": 1.8872,
+        "high_24h": 48306,
+        "low_24h": 46784.4,
+        "funding_rate": 0.000091,
+        "holding_amount": 37392.92340000062,
+        "notes": "Stale historical observation, predates latest closed candle; no executable quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "37 tail rows manually transcribed, 36 closed validated programmatically for timestamp alignment, continuity, finite values, OHLC bounds, nonnegative volume and exact overlap. One open at response time excluded; other 63 rows not independently validated.",
+        "request_time": "2026-12-14T09:52:39.815Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 36,
+        "last_closed_candle_end_at_response_time": "2026-12-14T09:50:00.000Z",
+        "last_closed_candle_close": 46837.5,
+        "last_closed_candle_age_seconds": 215.53,
+        "excluded_open_candle_start": "2026-12-14T09:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_intervals_since_previous_cutoff": 24,
+        "recovered_prior_gap_intervals": 12,
+        "overlap_verified_rows": 12,
+        "relative_volume": 0.38276211224262274,
+        "preceding_20_average_base_volume": 251.715875,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797231000000,
+            47500.8,
+            47581,
+            47494.2,
+            47524.2,
+            75.5021,
+            3589909.90385
+          ],
+          [
+            1797231300000,
+            47524.2,
+            47539.7,
+            47440.7,
+            47444.1,
+            51.5721,
+            2449017.49278
+          ],
+          [
+            1797231600000,
+            47444.1,
+            47476.1,
+            47362.1,
+            47476.1,
+            215.4618,
+            10211999.63584
+          ],
+          [
+            1797231900000,
+            47476.1,
+            47577.7,
+            47472.4,
+            47562.4,
+            133.5016,
+            6345548.72269
+          ],
+          [
+            1797232200000,
+            47562.4,
+            47577,
+            47506.8,
+            47514.3,
+            38.7884,
+            1843897.90613
+          ],
+          [
+            1797232500000,
+            47514.3,
+            47529.4,
+            47461.8,
+            47475.5,
+            49.9958,
+            2374606.94212
+          ],
+          [
+            1797232800000,
+            47475.5,
+            47475.5,
+            47277.4,
+            47301.2,
+            237.3645,
+            11238398.87996
+          ],
+          [
+            1797233100000,
+            47301.2,
+            47313.9,
+            47212.3,
+            47265.5,
+            237.7456,
+            11235034.02361
+          ],
+          [
+            1797233400000,
+            47265.5,
+            47418.6,
+            47264.3,
+            47402.2,
+            137.4593,
+            6507645.44557
+          ],
+          [
+            1797233700000,
+            47402.2,
+            47557,
+            47401.2,
+            47512.9,
+            131.8279,
+            6261517.66822
+          ],
+          [
+            1797234000000,
+            47512.9,
+            47512.9,
+            47318.5,
+            47318.6,
+            167.1384,
+            7919011.41858
+          ],
+          [
+            1797234300000,
+            47318.6,
+            47368,
+            47289.8,
+            47300,
+            184.6354,
+            8737539.21111
+          ],
+          [
+            1797234600000,
+            47300,
+            47365.9,
+            47269.6,
+            47351.9,
+            84.2936,
+            3988604.56917
+          ],
+          [
+            1797234900000,
+            47351.9,
+            47389.1,
+            47285.2,
+            47321.2,
+            131.7564,
+            6235961.10756
+          ],
+          [
+            1797235200000,
+            47321.2,
+            47348.3,
+            47276.7,
+            47332.3,
+            115.3829,
+            5459072.23844
+          ],
+          [
+            1797235500000,
+            47332.3,
+            47396.4,
+            47283.5,
+            47347.8,
+            179.2344,
+            8482160.17046
+          ],
+          [
+            1797235800000,
+            47347.8,
+            47348.5,
+            47277.4,
+            47301.7,
+            73.4055,
+            3472479.27282
+          ],
+          [
+            1797236100000,
+            47301.7,
+            47327.6,
+            47250,
+            47280,
+            275.1426,
+            13007728.3929
+          ],
+          [
+            1797236400000,
+            47280,
+            47280,
+            47151.9,
+            47178.8,
+            205.5786,
+            9704942.88568
+          ],
+          [
+            1797236700000,
+            47178.8,
+            47180,
+            47030.7,
+            47074.6,
+            527.3915,
+            24846183.48021
+          ],
+          [
+            1797237000000,
+            47074.6,
+            47135.7,
+            47020.6,
+            47041.6,
+            220.579,
+            10382963.23339
+          ],
+          [
+            1797237300000,
+            47041.6,
+            47041.6,
+            46840.3,
+            46883.1,
+            927.921,
+            43545151.84283
+          ],
+          [
+            1797237600000,
+            46883.1,
+            46993.3,
+            46860.4,
+            46961.2,
+            213.6239,
+            10030340.97863
+          ],
+          [
+            1797237900000,
+            46961.2,
+            47042.1,
+            46925,
+            46952.1,
+            427.2586,
+            20062151.93115
+          ],
+          [
+            1797238200000,
+            46952.1,
+            47083.4,
+            46952.1,
+            46999.4,
+            283.5076,
+            13335350.29032
+          ],
+          [
+            1797238500000,
+            46999.4,
+            47064.4,
+            46966.5,
+            47027.3,
+            111.4906,
+            5241757.52928
+          ],
+          [
+            1797238800000,
+            47027.3,
+            47039.6,
+            46870,
+            46890.9,
+            235.0745,
+            11031070.55842
+          ],
+          [
+            1797239100000,
+            46890.9,
+            46927.4,
+            46784.4,
+            46919.7,
+            370.9996,
+            17377277.53066
+          ],
+          [
+            1797239400000,
+            46919.7,
+            46975,
+            46888.3,
+            46972.1,
+            86.9323,
+            4080697.00162
+          ],
+          [
+            1797239700000,
+            46972.1,
+            47044.1,
+            46972,
+            47043.1,
+            178.0516,
+            8369431.87698
+          ],
+          [
+            1797240000000,
+            47043.1,
+            47067.6,
+            46949.1,
+            46949.1,
+            136.2131,
+            6405020.88231
+          ],
+          [
+            1797240300000,
+            46949.1,
+            46954.8,
+            46872.1,
+            46915.8,
+            86.7545,
+            4070178.94323
+          ],
+          [
+            1797240600000,
+            46915.8,
+            46915.9,
+            46786.3,
+            46825.6,
+            149.8594,
+            7018268.28794
+          ],
+          [
+            1797240900000,
+            46825.6,
+            46854.1,
+            46753.7,
+            46804.1,
+            198.4877,
+            9285930.35795
+          ],
+          [
+            1797241200000,
+            46804.1,
+            46847.8,
+            46771.7,
+            46812.1,
+            146.8115,
+            6872243.54719
+          ],
+          [
+            1797241500000,
+            46812.1,
+            46863,
+            46800,
+            46837.5,
+            96.3473,
+            4512218.39425
+          ]
+        ],
+        "local_range_high": 47083.4,
+        "local_range_low": 46753.7
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://financefeeds.com/bitcoin-holds-near-47000-as-etf-demand-recovers-but-fed-tightening-weighs-on-sentiment/",
+        "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS November PPI Dec 15 13:30 UTC / 21:30 PHT. Dec 14 reporting discusses ETF inflows and Fed tightening; Bamboo withdrawal halt reported. Complete news gate not established."
+      },
+      "blockers": [
+        "Direct Bitget HTTPS DNS resolution failed; web access to 1D/4H/1H/15m candles and contract specifications failed.",
+        "Ticker stale and before latest closed candle. No verified higher-timeframe alignment or fresh subsequent executable quote; latest volume does not meet threshold. Sizing, net RR and news gate not verified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 24 new closed intervals including 12 missing from previous run. Price traded below prior local support 47212.3 and reached 46753.7, but no retrospective short is permitted. Latest relative volume is below 1.2; no validated entry or evidence of realized strategy profitability. No rule changes.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

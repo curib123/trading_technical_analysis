@@ -11314,6 +11314,206 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261214T155226Z",
+      "evaluated_at": "2026-12-14T15:52:56.000Z",
+      "evaluation_started_at": "2026-12-14T15:52:26.000Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80c1501e6",
+      "ticker": {
+        "last": 47070.8,
+        "change_24h": -0.01709,
+        "exchange_timestamp_ms": 1797262656790,
+        "exchange_timestamp": "2026-12-14T15:37:36.790Z",
+        "age_seconds": 919.21,
+        "fresh": false,
+        "bid": 47070.8,
+        "ask": 47070.9,
+        "bid_size": 2.1539,
+        "ask_size": 3.3372,
+        "high_24h": 48149.7,
+        "low_24h": 46570.5,
+        "funding_rate": 0.000037,
+        "holding_amount": 36811.93750000055,
+        "notes": "Historical quote; no confirmed signal or subsequent executable quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "100 returned rows; 13 tail rows manually transcribed and validated for OHLC bounds, nonnegative volumes, continuity and overlap; 12 historical closed, one open at response excluded; 87 rows not independently validated. No new intervals.",
+        "request_time": "2026-12-14T14:52:43.353Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 12,
+        "last_closed_candle_end_at_response_time": "2026-12-14T14:50:00.000Z",
+        "last_closed_candle_close": 46778.6,
+        "last_closed_candle_age_seconds": 3776,
+        "excluded_open_candle_start": "2026-12-14T14:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "recovered_prior_gap_intervals": 0,
+        "overlap_verified_rows": 12,
+        "relative_volume": null,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797256200000,
+            46977.5,
+            47120.1,
+            46974.8,
+            46983.6,
+            515.6434,
+            24254887.9611
+          ],
+          [
+            1797256500000,
+            46983.6,
+            46986.8,
+            46863.7,
+            46863.7,
+            160.165,
+            7516249.64398
+          ],
+          [
+            1797256800000,
+            46863.7,
+            46880,
+            46786.7,
+            46856.2,
+            211.5876,
+            9908515.93222
+          ],
+          [
+            1797257100000,
+            46856.2,
+            46951.6,
+            46851.3,
+            46900,
+            134.8571,
+            6324887.32865
+          ],
+          [
+            1797257400000,
+            46900,
+            46941.1,
+            46871.5,
+            46878.3,
+            46.9763,
+            2203520.60846
+          ],
+          [
+            1797257700000,
+            46878.3,
+            46888.5,
+            46815.6,
+            46820.6,
+            64.8611,
+            3038499.90124
+          ],
+          [
+            1797258000000,
+            46820.6,
+            46901.6,
+            46814.4,
+            46835.5,
+            130.1208,
+            6097206.26081
+          ],
+          [
+            1797258300000,
+            46835.5,
+            46837.8,
+            46761.6,
+            46795.2,
+            122.7324,
+            5743608.32386
+          ],
+          [
+            1797258600000,
+            46795.2,
+            46980,
+            46761.5,
+            46824.5,
+            353.7994,
+            16578177.49094
+          ],
+          [
+            1797258900000,
+            46824.5,
+            46991.4,
+            46814,
+            46985.2,
+            215.6626,
+            10118313.13451
+          ],
+          [
+            1797259200000,
+            46985.2,
+            46995.1,
+            46689.6,
+            46738.2,
+            402.8036,
+            18858051.19277
+          ],
+          [
+            1797259500000,
+            46738.2,
+            46821.1,
+            46626.4,
+            46778.6,
+            518.5634,
+            24232913.73306
+          ]
+        ],
+        "local_range_high": 47120.1,
+        "local_range_low": 46626.4
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v3/market/candles?category=USDT-FUTURES&symbol=BTCUSDT&interval=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100&startTime=1797256200000&endTime=1797263400000",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://news.bitcoin.com/bitcoin-etf/571-million-flows-bitcoin-etfs-after-7-8-billion-exodus/",
+        "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "Dec 14 reporting describes ETF inflows followed by renewed selling after Fed tightening; no complete news gate established."
+      },
+      "blockers": [
+        "Direct HTTPS DNS failure; higher timeframes and contract specifications unavailable; alternative candle requests unsuccessful.",
+        "Stale cached 5m response identical to prior evaluation, 12 current intervals missing; no fresh confirmed structure, retest, volume, net RR or executable quote; full news gate not established."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Ticker increased from 46915.8 to 47070.8 while reported 24h low declined to 46570.5; missing closed candles prevent reconstruction of path or testing of breakout/retest. A later ticker cannot repair a candle gap. No simulated fill, no rule changes; sample remains insufficient to assess strategy profitability.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

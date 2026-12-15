@@ -16287,6 +16287,119 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261215T075227Z",
+      "evaluated_at": "2026-12-15T07:52:27Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 44185.8,
+        "change_24h": -0.06516,
+        "exchange_timestamp_ms": 1797319783474,
+        "exchange_timestamp": "2026-12-15T07:29:43.474Z",
+        "age_seconds": 1363.526,
+        "fresh": false,
+        "bid": 44185.7,
+        "ask": 44185.8,
+        "bid_size": 2.4262,
+        "ask_size": 1.1552,
+        "high_24h": 47557,
+        "low_24h": 43644.6,
+        "funding_rate": 0.000052,
+        "holding_amount": 36624.65760000052,
+        "notes": "Historical quote only, 22m43.526s old at evaluation; no confirmed signal or current executable quote."
+      },
+      "validated_timeframes": [],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "Stale cached response identical in requestTime to prior evaluation; two closed tail rows transcribed and matched exactly to previous journal. Other rows not revalidated. Open row at historical request time excluded; no newly verified closed intervals.",
+        "request_time": "2026-12-15T06:52:40.518Z",
+        "returned_rows": 100,
+        "last_closed_candle_end_at_response_time": "2026-12-15T06:50:00.000Z",
+        "last_closed_candle_close": 43714.5,
+        "last_closed_candle_age_seconds": 3747,
+        "excluded_open_candle_start": "2026-12-15T06:50:00.000Z",
+        "missing_current_closed_5m_intervals": 12,
+        "missing_interval_first_start": "2026-12-15T06:50:00.000Z",
+        "missing_interval_last_end": "2026-12-15T07:50:00.000Z",
+        "newly_verified_intervals_since_previous_cutoff": 0,
+        "overlap_verified_rows": 2,
+        "overlap_verified_ohlcv": [
+          [
+            1797316800000,
+            43982.3,
+            43989.4,
+            43666,
+            43870.9,
+            2075.186,
+            90899302.29252
+          ],
+          [
+            1797317100000,
+            43870.9,
+            43882.9,
+            43675.2,
+            43714.5,
+            439.8706,
+            19248696.08025
+          ]
+        ]
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=50",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100&endTime=1797321000000",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.chaincatcher.com/en/article/2312979"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS official calendar confirms November PPI December 15 13:30 UTC / 21:30 PHT; Bitget Research describes risk-asset weakness. Full news gate not established."
+      },
+      "blockers": [
+        "Direct Bitget candle requests for all five timeframes failed DNS resolution.",
+        "Web fallback 1D/4H/1H/15m and contract specifications inaccessible. Alternate 5m limit, history and endTime queries inaccessible; only cached prior 5m snapshot returned, leaving 12 current closed intervals unverified.",
+        "Stale ticker; no verified current multi-timeframe structure, subsequent executable quote, net 3R, lot/margin feasibility or complete news gate."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "The same prior candle response timestamp recurred; successful HTTP retrieval does not establish freshness. Ticker reports a later historical price of 44185.8 and low24h 43644.6, but the price path and any retest are unverified. Twelve missing intervals prevent signal validation; no retroactive entry or inference of profitability. No strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

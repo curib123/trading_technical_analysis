@@ -16400,6 +16400,337 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261215T085227Z",
+      "evaluated_at": "2026-12-15T08:52:48.000Z",
+      "evaluation_started_at": "2026-12-15T08:52:27Z",
+      "timestamp_note": "Evaluation observation timestamp from local clock after candle response; no backdated execution.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 43912.2,
+        "change_24h": -0.06718,
+        "exchange_timestamp_ms": 1797323384923,
+        "exchange_timestamp": "2026-12-15T08:29:44.923Z",
+        "age_seconds": 1383.077,
+        "fresh": false,
+        "bid": 43912.1,
+        "ask": 43912.2,
+        "bid_size": 2.9702,
+        "ask_size": 7.6336,
+        "high_24h": 47277.6,
+        "low_24h": 43644.6,
+        "funding_rate": 0.000026,
+        "holding_amount": 36697.06850000053,
+        "notes": "Historical ticker predates latest closed candle, cannot execute at this quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "100 rows returned; 26 closed tail rows manually transcribed and validated for alignment, continuity, OHLC, finite nonnegative volume, closure and prior two-row overlap. 1 open row excluded, 73 older rows not independently validated. Prior 12-interval gap recovered.",
+        "request_time": "2026-12-15T08:52:37.867Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 26,
+        "last_closed_candle_end_at_response_time": "2026-12-15T08:50:00.000Z",
+        "last_closed_candle_close": 44706.7,
+        "last_closed_candle_age_seconds": 168,
+        "excluded_open_candle_start": "2026-12-15T08:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "newly_verified_intervals_since_previous_cutoff": 24,
+        "recovered_prior_gap_intervals": 12,
+        "overlap_verified_rows": 2,
+        "relative_volume": 3.9533267521606485,
+        "preceding_20_average_volume": 404.81134,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797316800000,
+            43982.3,
+            43989.4,
+            43666,
+            43870.9,
+            2075.186,
+            90899302.29252
+          ],
+          [
+            1797317100000,
+            43870.9,
+            43882.9,
+            43675.2,
+            43714.5,
+            439.8706,
+            19248696.08025
+          ],
+          [
+            1797317400000,
+            43714.5,
+            43800,
+            43644.6,
+            43670,
+            390.4343,
+            17072714.87012
+          ],
+          [
+            1797317700000,
+            43670,
+            43734.2,
+            43654.9,
+            43671,
+            377.7642,
+            16503892.72451
+          ],
+          [
+            1797318000000,
+            43671,
+            44138.3,
+            43671,
+            44018,
+            1717.2209,
+            75487909.84763
+          ],
+          [
+            1797318300000,
+            44018,
+            44171.6,
+            43916.5,
+            44128.5,
+            781.9693,
+            34440323.18923
+          ],
+          [
+            1797318600000,
+            44128.5,
+            44300,
+            44117,
+            44252.4,
+            621.8307,
+            27497537.35242
+          ],
+          [
+            1797318900000,
+            44252.4,
+            44269.3,
+            44161.5,
+            44211,
+            290.0533,
+            12824755.44855
+          ],
+          [
+            1797319200000,
+            44211,
+            44230.7,
+            44075.1,
+            44226,
+            371.1613,
+            16378032.4936
+          ],
+          [
+            1797319500000,
+            44226,
+            44226.1,
+            44077,
+            44174.2,
+            269.657,
+            11905543.05643
+          ],
+          [
+            1797319800000,
+            44174.2,
+            44321.8,
+            44159.6,
+            44290,
+            229.1684,
+            10143698.31308
+          ],
+          [
+            1797320100000,
+            44290,
+            44325.6,
+            44215.9,
+            44268,
+            222.7852,
+            9864403.96338
+          ],
+          [
+            1797320400000,
+            44268,
+            44392.5,
+            44243.3,
+            44318.7,
+            468.6284,
+            20783373.32839
+          ],
+          [
+            1797320700000,
+            44318.7,
+            44347.2,
+            44216.5,
+            44243,
+            185.6777,
+            8222164.13431
+          ],
+          [
+            1797321000000,
+            44243,
+            44264.7,
+            44146.5,
+            44186.9,
+            275.4818,
+            12177433.50628
+          ],
+          [
+            1797321300000,
+            44186.9,
+            44194.4,
+            44105.8,
+            44105.8,
+            234.2729,
+            10343100.70232
+          ],
+          [
+            1797321600000,
+            44105.8,
+            44134.4,
+            44037.7,
+            44093.3,
+            331.9754,
+            14634013.75287
+          ],
+          [
+            1797321900000,
+            44093.3,
+            44174.7,
+            44018,
+            44039.8,
+            276.3878,
+            12182684.86481
+          ],
+          [
+            1797322200000,
+            44039.8,
+            44099,
+            44019.4,
+            44079,
+            255.3596,
+            11250006.98884
+          ],
+          [
+            1797322500000,
+            44079,
+            44131.8,
+            43834.1,
+            43908.5,
+            458.5551,
+            20158104.13501
+          ],
+          [
+            1797322800000,
+            43908.5,
+            43969.4,
+            43741.8,
+            43830.3,
+            732.2776,
+            32118203.51867
+          ],
+          [
+            1797323100000,
+            43830.3,
+            43960.7,
+            43826.2,
+            43931.1,
+            442.5964,
+            19441888.21766
+          ],
+          [
+            1797323400000,
+            43931.1,
+            44455,
+            43926.4,
+            44336.4,
+            1205.9207,
+            53337204.39882
+          ],
+          [
+            1797323700000,
+            44336.4,
+            44374.9,
+            44248.5,
+            44345.5,
+            309.6096,
+            13717291.63366
+          ],
+          [
+            1797324000000,
+            44345.5,
+            44375.9,
+            44282.9,
+            44316.5,
+            132.8586,
+            5889748.23288
+          ],
+          [
+            1797324300000,
+            44316.5,
+            44808.4,
+            44297.3,
+            44706.7,
+            1600.3515,
+            71398794.9726
+          ]
+        ],
+        "local_range_high": 44808.4,
+        "local_range_low": 43644.6,
+        "recovery_breakout_close_relative_volume": 2.699845441594971,
+        "recovery_latest_close_relative_volume": 3.9533267521606485
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=usdt-futures",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=usdt-futures&symbol=BTCUSDT",
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/"
+      ],
+      "news_context": {
+        "gate": "Partial",
+        "context": "BLS schedule confirms November PPI December 15 13:30 UTC / 21:30 PHT. Reuters technical report notes downside risk; comprehensive macro/security/news gate not established."
+      },
+      "blockers": [
+        "Direct 1H public API request failed DNS resolution. Web higher-timeframe fallbacks and contract specifications inaccessible.",
+        "Stale ticker predates latest closed candle. Multi-timeframe alignment, subsequent executable quote, lot/margin feasibility, net 3R and complete news gate unverified."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered all 12 missing intervals from previous run, plus 12 current intervals. Observed recovery from 43644.6 low to 44706.7 latest close, with elevated relative volume on latest candle. Recovery is not a confirmed reversal or executable signal; stale ticker and unavailable higher timeframes still block entry. No hypothetical P&L, no retrospective fill, no strategy change.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

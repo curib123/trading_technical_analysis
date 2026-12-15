@@ -18498,6 +18498,186 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261215T175226Z",
+      "evaluated_at": "2026-12-15T17:52:52.457Z",
+      "evaluation_started_at": "2026-12-15T17:52:26Z",
+      "timestamp_note": "Evaluation clock from runtime UTC; exchange request and ticker timestamps independently recorded; neither is a simulated fill.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 45060,
+        "change_24h": -0.0369,
+        "exchange_timestamp_ms": 1797356685142,
+        "exchange_timestamp": "2026-12-15T17:44:45.142Z",
+        "request_time": "2026-12-15T17:44:45.141Z",
+        "age_seconds": 487.315,
+        "fresh": false,
+        "bid": 45059.9,
+        "ask": 45060,
+        "bid_size": 3.3668,
+        "ask_size": 3.997,
+        "high_24h": 46866.7,
+        "low_24h": 43644.6,
+        "funding_rate": 0.000009,
+        "holding_amount": 37391.9635000007,
+        "quote_volume_24h": 4159514306.6384,
+        "notes": "Timestamp later than last validated candle but stale at evaluation; no confirmed signal or executable quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "9 closed tail rows transcribed from exchange JSON; validated OHLC, grid, continuity, volume, closure, exact two-row overlap; one open-at-response row excluded; 90 older rows not revalidated. Snapshot stale at evaluation.",
+        "request_time": "2026-12-15T17:29:10.367Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 9,
+        "last_closed_candle_end_at_response_time": "2026-12-15T17:25:00.000Z",
+        "last_closed_candle_close": 44990.1,
+        "last_closed_candle_age_seconds": 1672.457,
+        "excluded_open_candle_start": "2026-12-15T17:25:00.000Z",
+        "missing_current_closed_5m_intervals": 5,
+        "missing_interval_start": "2026-12-15T17:25:00.000Z",
+        "missing_interval_end_exclusive": "2026-12-15T17:50:00.000Z",
+        "newly_verified_intervals_since_previous_cutoff": 7,
+        "overlap_verified_rows": 2,
+        "relative_volume": 1.0942823198601952,
+        "preceding_20_average_volume": 247.55293499999993,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797352800000,
+            44911.9,
+            44969.3,
+            44751.2,
+            44965.9,
+            660.062,
+            29589014.1884
+          ],
+          [
+            1797353100000,
+            44965.9,
+            45026.9,
+            44868.6,
+            44992.9,
+            141.5042,
+            6362463.2755
+          ],
+          [
+            1797353400000,
+            44992.9,
+            45124.5,
+            44959.2,
+            45070.6,
+            143.0239,
+            6442897.84706
+          ],
+          [
+            1797353700000,
+            45070.6,
+            45085.3,
+            44960,
+            44972.3,
+            78.9842,
+            3554808.48985
+          ],
+          [
+            1797354000000,
+            44972.3,
+            45038,
+            44892,
+            44909.1,
+            162.0821,
+            7286893.57448
+          ],
+          [
+            1797354300000,
+            44909.1,
+            44989,
+            44857.1,
+            44989,
+            86.4805,
+            3883341.64966
+          ],
+          [
+            1797354600000,
+            44989,
+            45039.5,
+            44942.6,
+            44966.6,
+            164.263,
+            7390283.31184
+          ],
+          [
+            1797354900000,
+            44966.6,
+            44988.8,
+            44837.8,
+            44842.6,
+            94.8408,
+            4256485.40929
+          ],
+          [
+            1797355200000,
+            44842.6,
+            44994.7,
+            44780.1,
+            44990.1,
+            270.8928,
+            12145101.59599
+          ]
+        ],
+        "local_range_high": 45124.5,
+        "local_range_low": 44780.1
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&startTime=1797353400000&endTime=1797357000000&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/bitcoin-under-pressure-again-sP6xMJVuYDgRCeDWpQ2f",
+        "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818"
+      ],
+      "news_context": {
+        "gate": "Partial; comprehensive news gate and spread normalization unverified",
+        "context": "Dec 15 WSJ reporting describes Dec 14 ETF net outflows of $289m and stronger underlying producer inflation reinforcing tightening expectations; no complete gate."
+      },
+      "blockers": [
+        "Direct public HTTPS ticker DNS resolution failed. Higher timeframe 1D/4H/1H/15m requests at 100 and 200 limits and contract specs unavailable. Alternate 5m 200, history and timestamp-window requests failed.",
+        "5 closed 5m intervals unverified at evaluation; stale ticker, no confirmed multi-timeframe signal, net 3R, contract size or margin feasibility, complete news gate or fresh executable quote."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Seven newly validated closed 5m intervals show range 44780.1–45124.5; last closed price 44990.1. Later ticker 45060 does not establish intervening candle path. Successful response with stale exchange timestamps remains an operational hazard. No trades across 106 evaluations; no evidence of profitability.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

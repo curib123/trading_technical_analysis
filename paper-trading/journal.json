@@ -18228,7 +18228,8 @@
         ],
         "local_range_high": 45393.8,
         "local_range_low": 44614,
-        "prior_low_breakdown_relative_volume": 1.5861906309946698
+        "prior_low_breakdown_relative_volume": 1.2494866103085838,
+        "pre_breakdown_relative_volume": 1.5861906309946698
       },
       "sources": [
         "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
@@ -18261,7 +18262,7 @@
         "open_positions_after": 0,
         "net_realized_pnl_usdt": 0
       },
-      "lesson": "New closed 5m range 44614–45393.8. Previous local low 44837.5 was first breached on a closing basis at 44673 (15:15 UTC); the preceding 44886.1 close remained above that level. Price later recovered above 45000, closing 45067.5 at 15:50 UTC. No confirmed higher-timeframe setup or fresh subsequent executable quote; no retrospective fill. 104 evaluations without trades; ongoing data limitation is not evidence of profitability.",
+      "lesson": "New closed 5m range 44614–45393.8. Previous local low 44837.5 was first breached on a closing basis at 44673 (15:15 UTC, relative volume 1.249x); the preceding 44886.1 close remained above that level. Price later recovered above 45000, closing 45067.5 at 15:50 UTC. No confirmed higher-timeframe setup or fresh subsequent executable quote; no retrospective fill. 104 evaluations without trades; ongoing data limitation is not evidence of profitability.",
       "metrics_after": {
         "wins": 0,
         "losses": 0,

@@ -18678,6 +18678,455 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261215T185227Z",
+      "evaluated_at": "2026-12-15T18:53:27.143Z",
+      "evaluation_started_at": "2026-12-15T18:52:27Z",
+      "timestamp_note": "Actual evaluation time; exchange snapshots independently timestamped; no simulated fill.",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": {
+        "last": 45289.4,
+        "change_24h": -0.03063,
+        "exchange_timestamp_ms": 1797360335105,
+        "exchange_timestamp": "2026-12-15T18:45:35.105Z",
+        "request_time": "2026-12-15T18:45:35.104Z",
+        "age_seconds": 472.038,
+        "fresh": false,
+        "bid": 45289.3,
+        "ask": 45289.4,
+        "bid_size": 3.561,
+        "ask_size": 0.6804,
+        "high_24h": 46866.7,
+        "low_24h": 43644.6,
+        "funding_rate": 0.000032,
+        "holding_amount": 37472.871400000724,
+        "quote_volume_24h": 4283996390.53555,
+        "notes": "Stale ticker earlier than latest verified close; not a subsequent executable quote."
+      },
+      "validated_timeframes": [
+        "5m"
+      ],
+      "candle_validation": {
+        "timeframe": "5m",
+        "status": "38 closed tail rows manually transcribed from public exchange JSON; validated OHLC bounds, timestamps, grid, volume, closure, continuity and 9 exact previous overlaps. One open row excluded; 61 older rows not independently revalidated.",
+        "request_time": "2026-12-15T18:52:39.551Z",
+        "returned_rows": 100,
+        "validated_closed_tail_rows": 38,
+        "last_closed_candle_end_at_response_time": "2026-12-15T18:50:00.000Z",
+        "last_closed_candle_close": 45282.2,
+        "last_closed_candle_age_seconds": 207.143,
+        "excluded_open_candle_start": "2026-12-15T18:50:00.000Z",
+        "missing_current_closed_5m_intervals": 0,
+        "missing_interval_start": null,
+        "missing_interval_end_exclusive": null,
+        "newly_verified_intervals_since_previous_cutoff": 17,
+        "recovered_previous_missing_intervals": 5,
+        "overlap_verified_rows": 9,
+        "relative_volume": 0.5220912367661271,
+        "preceding_20_average_volume": 285.25473999999997,
+        "validated_closed_tail_ohlcv": [
+          [
+            1797349200000,
+            44945.1,
+            45057,
+            44912.7,
+            45009.8,
+            177.9779,
+            8010031.74589
+          ],
+          [
+            1797349500000,
+            45009.8,
+            45219.3,
+            44909.2,
+            45067.5,
+            340.9382,
+            15370080.47161
+          ],
+          [
+            1797349800000,
+            45067.5,
+            45266.7,
+            45042.2,
+            45092.3,
+            537.8272,
+            24303896.429
+          ],
+          [
+            1797350100000,
+            45092.3,
+            45188,
+            45010.4,
+            45035.1,
+            127.5191,
+            5749940.70659
+          ],
+          [
+            1797350400000,
+            45035.1,
+            45047.5,
+            44779.6,
+            44907.5,
+            735.358,
+            33025162.40417
+          ],
+          [
+            1797350700000,
+            44907.5,
+            45064.9,
+            44884.7,
+            44981,
+            239.8671,
+            10794880.02529
+          ],
+          [
+            1797351000000,
+            44981,
+            45026.8,
+            44900.2,
+            44911.8,
+            91.5501,
+            4117503.19854
+          ],
+          [
+            1797351300000,
+            44911.8,
+            45126.8,
+            44857.1,
+            45117,
+            95.9007,
+            4312118.98869
+          ],
+          [
+            1797351600000,
+            45117,
+            45186.9,
+            45046.1,
+            45181.3,
+            217.5539,
+            9815229.31592
+          ],
+          [
+            1797351900000,
+            45181.3,
+            45199.7,
+            44851.2,
+            44851.3,
+            258.4716,
+            11633537.92522
+          ],
+          [
+            1797352200000,
+            44851.3,
+            44899.1,
+            44800,
+            44836,
+            373.1771,
+            16730653.74425
+          ],
+          [
+            1797352500000,
+            44836,
+            44994.4,
+            44800,
+            44911.9,
+            223.6771,
+            10035733.4812
+          ],
+          [
+            1797352800000,
+            44911.9,
+            44969.3,
+            44751.2,
+            44965.9,
+            660.062,
+            29589014.1884
+          ],
+          [
+            1797353100000,
+            44965.9,
+            45026.9,
+            44868.6,
+            44992.9,
+            141.5042,
+            6362463.2755
+          ],
+          [
+            1797353400000,
+            44992.9,
+            45124.5,
+            44959.2,
+            45070.6,
+            143.0239,
+            6442897.84706
+          ],
+          [
+            1797353700000,
+            45070.6,
+            45085.3,
+            44960,
+            44972.3,
+            78.9842,
+            3554808.48985
+          ],
+          [
+            1797354000000,
+            44972.3,
+            45038,
+            44892,
+            44909.1,
+            162.0821,
+            7286893.57448
+          ],
+          [
+            1797354300000,
+            44909.1,
+            44989,
+            44857.1,
+            44989,
+            86.4805,
+            3883341.64966
+          ],
+          [
+            1797354600000,
+            44989,
+            45039.5,
+            44942.6,
+            44966.6,
+            164.263,
+            7390283.31184
+          ],
+          [
+            1797354900000,
+            44966.6,
+            44988.8,
+            44837.8,
+            44842.6,
+            94.8408,
+            4256485.40929
+          ],
+          [
+            1797355200000,
+            44842.6,
+            44994.7,
+            44780.1,
+            44990.1,
+            270.8928,
+            12145101.59599
+          ],
+          [
+            1797355500000,
+            44990.1,
+            44999,
+            44872.3,
+            44896.2,
+            37.0402,
+            1663938.16277
+          ],
+          [
+            1797355800000,
+            44896.2,
+            44962.3,
+            44814.8,
+            44821.4,
+            109.4019,
+            4909379.75379
+          ],
+          [
+            1797356100000,
+            44821.4,
+            44923.6,
+            44792.4,
+            44902.5,
+            161.9209,
+            7261079.09792
+          ],
+          [
+            1797356400000,
+            44902.5,
+            45095.9,
+            44890.1,
+            45087.3,
+            273.4016,
+            12308727.59598
+          ],
+          [
+            1797356700000,
+            45087.3,
+            45170.3,
+            45021.6,
+            45137.7,
+            194.4784,
+            8770632.42326
+          ],
+          [
+            1797357000000,
+            45137.7,
+            45157.7,
+            44974,
+            44999.4,
+            165.6787,
+            7464379.18759
+          ],
+          [
+            1797357300000,
+            44999.4,
+            45065.7,
+            44974,
+            45005.2,
+            155.9929,
+            7023738.91641
+          ],
+          [
+            1797357600000,
+            45005.2,
+            45450,
+            44999.4,
+            45391,
+            626.4492,
+            28368382.41833
+          ],
+          [
+            1797357900000,
+            45391,
+            45850.3,
+            45297.8,
+            45620.6,
+            1500.3818,
+            68411121.52427
+          ],
+          [
+            1797358200000,
+            45620.6,
+            45641.1,
+            45487.8,
+            45582,
+            375.9255,
+            17126359.62727
+          ],
+          [
+            1797358500000,
+            45582,
+            45747,
+            45542.6,
+            45630.3,
+            615.4658,
+            28092919.37637
+          ],
+          [
+            1797358800000,
+            45630.3,
+            45700,
+            45537.6,
+            45587.3,
+            138.3443,
+            6313132.96973
+          ],
+          [
+            1797359100000,
+            45587.3,
+            45627.8,
+            45428.1,
+            45450.5,
+            265.3057,
+            12069295.4489
+          ],
+          [
+            1797359400000,
+            45450.5,
+            45467.9,
+            45354,
+            45354.2,
+            232.1891,
+            10536350.60395
+          ],
+          [
+            1797359700000,
+            45354.2,
+            45397,
+            45303.3,
+            45328.2,
+            75.0907,
+            3404688.86581
+          ],
+          [
+            1797360000000,
+            45328.2,
+            45380.8,
+            45233.5,
+            45260.8,
+            161.551,
+            7317707.31093
+          ],
+          [
+            1797360300000,
+            45260.8,
+            45409.3,
+            45245.9,
+            45282.2,
+            148.929,
+            6751007.5527
+          ]
+        ],
+        "local_range_high": 45850.3,
+        "local_range_low": 44792.4,
+        "breakout_observation": {
+          "prior_local_high": 45124.5,
+          "breakout_candle_end": "2026-12-15T18:05:00.000Z",
+          "breakout_close": 45391,
+          "breakout_relative_volume": 3.1535896524472458,
+          "continuation_candle_end": "2026-12-15T18:10:00.000Z",
+          "continuation_close": 45620.6,
+          "continuation_relative_volume": 6.848207998173182,
+          "confirmed_protocol_retest": false
+        }
+      },
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=5m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=100",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES&symbol=BTCUSDT",
+        "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+        "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818"
+      ],
+      "news_context": {
+        "gate": "Partial; comprehensive news gate and spread normalization unverified",
+        "context": "Dec 15 reporting on Dec 14 ETF outflows and stronger underlying producer inflation; no complete gate."
+      },
+      "blockers": [
+        "Direct HTTPS DNS resolution failed; higher timeframe 1D/4H/1H/15m at 100 and 200 limits and contract specs inaccessible.",
+        "Ticker stale and earlier than latest close; no verified multi-timeframe signal, fresh executable quote, net 3R, contract size or margin feasibility, complete news gate."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "Recovered 5 previously missing intervals; 17 newly verified closed candles. Local breakout above 45124.5 closed at 45391 with 3.154x relative volume, followed by 45620.6 close with 6.848x; subsequent pullback to 45282.2. This is observational only; no confirmed protocol retest or executable entry. No trades across 107 evaluations; profitability untested.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {

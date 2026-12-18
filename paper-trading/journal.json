@@ -78840,6 +78840,49 @@
         "average_r": null,
         "expectancy_usdt": null
       }
+    },
+    {
+      "id": "scheduled-20261218T075244Z",
+      "evaluated_at": "2026-12-18T07:52:44Z",
+      "decision": "WAIT",
+      "skill_sha": "76dc669b3cfa0b7ebbb5df3d7e31d0514c503157",
+      "protocol_sha": "705b1654b5242cceef8bf53c282c80b70c1501e6",
+      "ticker": null,
+      "validated_timeframes": [],
+      "sources": [
+        "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1D&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1H&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=15m&limit=200",
+        "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=5m&limit=200"
+      ],
+      "blockers": [
+        "Bitget public API ticker endpoint was not accessible in this run; no verified current ticker, bid/ask, 24-hour change or exchange timestamp could be obtained.",
+        "Bitget public OHLCV endpoints for 1D, 4H, 1H, 15M and 5M could not be retrieved or validated; closed-candle continuity, freshness, and entry/exit sequencing cannot be established.",
+        "With no verified fresh 5M candles, existing-position candle processing and new confirmed-signal assessment are blocked. No positions were open in the fetched journal, so no exit was due.",
+        "News/macro gate, contract lot-size and margin feasibility were not independently verified; no simulated entry is permitted."
+      ],
+      "position_management": {
+        "open_positions_before": 0,
+        "entries": 0,
+        "exits": 0,
+        "open_positions_after": 0,
+        "net_realized_pnl_usdt": 0
+      },
+      "lesson": "A failed market-data retrieval is an operational WAIT, not a strategy loss or evidence of market direction. Preserve the virtual equity and trade statistics; do not synthesize candles, mark positions from stale prices, or enter retroactively. Resume only after fresh timestamped Bitget data and contiguous closed candles are verifiable.",
+      "metrics_after": {
+        "wins": 0,
+        "losses": 0,
+        "breakeven": 0,
+        "net_pnl_usdt": 0,
+        "win_rate": null,
+        "max_drawdown": 0,
+        "realized_equity_usdt": 15,
+        "profit_factor": null,
+        "average_r": null,
+        "expectancy_usdt": null
+      }
     }
   ],
   "metrics": {
